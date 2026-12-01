@@ -1,9 +1,10 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-01 07:31 ET — 332 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-01 10:16 ET — 333 roles from 88 company boards · 1 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
+| Robinhood | Enterprise Security Intern (Summer 2027) 🆕 | Cybersecurity | Maybe | California | Menlo Park, CA | 2026-12-01 03:00 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-11-23 12:43 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-11-23 12:42 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-11-23 12:43 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -240,9 +241,9 @@ _Last updated 2026-12-01 07:31 ET — 332 roles from 88 company boards · 0 new 
 | Trace3 | Sr. Architect | Offensive Security/ AI Testing/ Cloud Testing (Remote) | Cybersecurity | Maybe | Tennessee | Nashville, TN | 2026-11-04 14:57 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8353779) |
 | Trace3 | Architect | GRC/AI Governance (Remote) | Cybersecurity | Maybe | Texas | Dallas, TX, United States | 2026-11-23 14:44 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8353764) |
 | Trace3 | Senior Solutions Architect | Vulnerability/Exposure Management (Remote) | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-10-23 14:08 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8318943) |
-| Twilio | Fraud Specialist, Supplier Operations & Governance | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-11-20 18:27 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8386095) |
-| Twilio | Principal Engineer, Cloud Security | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-11-30 17:02 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405813) |
-| Twilio | Senior Engineer, Security Automation | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-11-30 03:23 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405805) |
+| Twilio | Fraud Specialist, Supplier Operations & Governance | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-12-01 03:31 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8386095) |
+| Twilio | Principal Engineer, Cloud Security | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-12-01 03:30 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405813) |
+| Twilio | Senior Engineer, Security Automation | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-12-01 03:30 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405805) |
 | UltraViolet Cyber | Cybersecurity Architect | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 20:44 | [Apply](https://jobs.lever.co/uvcyber/24ebbe5e-b397-4c3d-bf0a-07de8679b61e) |
 | UltraViolet Cyber | IAM Security Engineer | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 21:52 | [Apply](https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa) |
 | UltraViolet Cyber | Account Executive | Cybersecurity Services (Southeast Territory) | Cybersecurity | Maybe | North Carolina | North Carolina | 2026-10-26 17:00 | [Apply](https://jobs.lever.co/uvcyber/f65b7921-2189-4cf4-8dc3-1d65cee96b07) |
