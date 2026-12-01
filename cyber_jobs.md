@@ -1,18 +1,9 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new since last run_
+_Last updated 2026-12-01 07:31 ET — 332 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| Databricks | Senior Staff Security Assurance Engineer - Public Sector 🆕 | Cybersecurity | Maybe | Virginia, Washington, Washington DC | Remote - Virginia; Remote - Washington D.C.; United States | 2026-11-30 00:40 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002) |
-| GuidePoint Security | Cloud Security Engineer (Remote) - Northeast region 🆕 | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 19:03 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004) |
-| Robinhood | Physical Security Operations Lead 🆕 | Cybersecurity | Maybe | New York | New York, NY | 2026-11-30 14:02 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8430351?t=gh_src=&gh_jid=8430351) |
-| UltraViolet Cyber | Cybersecurity Architect 🆕 | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 20:44 | [Apply](https://jobs.lever.co/uvcyber/24ebbe5e-b397-4c3d-bf0a-07de8679b61e) |
-| UltraViolet Cyber | IAM Security Engineer 🆕 | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 21:52 | [Apply](https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa) |
-| Zscaler | Product Marketing Manager - ThreatLabz 🆕 | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 20:41 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5304063007) |
-| Zscaler | Staff DevOps Engineer - Platform Engineering (AI Security) 🆕 | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-11-30 22:24 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5298629007) |
-| Brex | Support Specialist 🆕 | IT / On-Ramp | Maybe | Utah | Salt Lake City, Utah, United States | 2026-11-30 15:37 | [Apply](https://www.brex.com/careers/8966011002?gh_jid=8966011002) |
-| Wiz | Manager of Applied AI, Solutions Support Engineering 🆕 | IT / On-Ramp | Maybe | Remote (US) | Remote - USA | 2026-11-30 12:50 | [Apply](https://www.wiz.io/careers/job/4719843006/:title?gh_jid=4719843006) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-11-23 12:43 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-11-23 12:42 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-11-23 12:43 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -78,6 +69,7 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | Databricks | Staff Software Engineer - Threat and Abuse Defense | Cybersecurity | Maybe | California | Mountain View, California | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002) |
 | Databricks | Staff Technical Program Manager- Security | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8864290002) |
 | Databricks | Staff Technical Program Manager - Cleared/Security | Cybersecurity | Maybe | Virginia, Washington | McLean, Virginia; Washington, D.C. | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8493148002) |
+| Databricks | Senior Staff Security Assurance Engineer - Public Sector | Cybersecurity | Maybe | Virginia, Washington, Washington DC | Remote - Virginia; Remote - Washington D.C.; United States | 2026-11-30 00:40 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002) |
 | Databricks | Deputy Facility Security Officer | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8811713002) |
 | Databricks | Senior Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | Washington | Bellevue, Washington | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7274902002) |
 | Databricks | Sr. Forward Deployed Engineer (FDE) - Public Sector/National Security | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8657478002) |
@@ -126,6 +118,7 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | GuidePoint Security | Application Security Engineer - Northeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:30 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6207768004?gh_jid=6207768004) |
 | GuidePoint Security | Application Security Engineer - Southeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:51 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6218520004?gh_jid=6218520004) |
 | GuidePoint Security | Cloud Security Engineer - Mid-Atlantic region (Remote) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-26 08:56 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6270593004?gh_jid=6270593004) |
+| GuidePoint Security | Cloud Security Engineer (Remote) - Northeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 19:03 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004) |
 | GuidePoint Security | DevSecOps Engineer - AWS - Northeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-18 09:39 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6264977004?gh_jid=6264977004) |
 | GuidePoint Security | DevSecOps Presales Solutions Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-20 11:38 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6228770004?gh_jid=6228770004) |
 | GuidePoint Security | Fortinet Network Security Engineer - North Central region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-21 15:54 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6231190004?gh_jid=6231190004) |
@@ -199,7 +192,6 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | Palantir | Senior Identity Security Engineer | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-05-28 21:18 | [Apply](https://jobs.lever.co/palantir/146aba99-2a9a-44ee-9fb3-42dd1e211221) |
 | Palantir | Supply Chain Security Analyst | Cybersecurity | Maybe | Washington | Washington, D.C. | 2021-10-20 08:05 | [Apply](https://jobs.lever.co/palantir/26c63e91-64bb-4a9d-8b24-f51754bffb83) |
 | Palantir | Technical Program Manager - Security | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-07-20 15:01 | [Apply](https://jobs.lever.co/palantir/b908b3e4-81f9-47b3-9088-ee8dd3932003) |
-| Ping Identity | Senior GRC Analyst | Cybersecurity | Maybe | Remote (US) | USA - Remote | 2026-10-27 11:33 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8911623002) |
 | Recorded Future | Senior Software Engineer: Ransomware Collections | Cybersecurity | Maybe | Massachusetts | Boston, MA | 2026-10-30 10:09 | [Apply](https://job-boards.greenhouse.io/recordedfuture/jobs/8917984002) |
 | Recorded Future | Senior Threat Intelligence Analyst | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-11-06 14:31 | [Apply](https://job-boards.greenhouse.io/recordedfuture/jobs/8917956002) |
 | Recorded Future | Senior Software Engineer: Ransomware Collections | Cybersecurity | Maybe | Washington | Washington, DC | 2026-10-30 10:09 | [Apply](https://job-boards.greenhouse.io/recordedfuture/jobs/8920083002) |
@@ -212,6 +204,7 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | Robinhood | Senior Physical Security Operations Manager | Cybersecurity | Maybe | California, New York | Menlo Park, CA; New York, NY | 2026-11-25 16:12 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652) |
 | Robinhood | Staff Software Engineer, AI Security | Cybersecurity | Maybe | California, Washington | Bellevue, WA; Menlo Park, CA | 2026-10-30 11:11 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383) |
 | Robinhood | Staff Software Engineer, Security Platform | Cybersecurity | Maybe | California, Washington | Bellevue, WA; Menlo Park, CA | 2026-10-30 11:04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8167546?t=gh_src=&gh_jid=8167546) |
+| Robinhood | Physical Security Operations Lead | Cybersecurity | Maybe | New York | New York, NY | 2026-11-30 14:02 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8430351?t=gh_src=&gh_jid=8430351) |
 | Robinhood | Offensive Security Engineer | Cybersecurity | Maybe | Washington | Bellevue, WA | 2026-11-02 17:08 | [Apply](https://boards.greenhouse.io/robinhood/jobs/7460167?t=gh_src=&gh_jid=7460167) |
 | Rubrik | Application Security Engineer | Cybersecurity | Maybe | California | Palo Alto, CA | 2026-11-09 12:34 | [Apply](https://www.rubrik.com/company/careers/departments/job.8366954?gh_jid=8366954) |
 | Rubrik | Manager, CyberSecurity Risk Management | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-03 16:29 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306164?gh_jid=8306164) |
@@ -250,6 +243,8 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | Twilio | Fraud Specialist, Supplier Operations & Governance | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-11-20 18:27 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8386095) |
 | Twilio | Principal Engineer, Cloud Security | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-11-30 17:02 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405813) |
 | Twilio | Senior Engineer, Security Automation | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-11-30 03:23 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405805) |
+| UltraViolet Cyber | Cybersecurity Architect | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 20:44 | [Apply](https://jobs.lever.co/uvcyber/24ebbe5e-b397-4c3d-bf0a-07de8679b61e) |
+| UltraViolet Cyber | IAM Security Engineer | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 21:52 | [Apply](https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa) |
 | UltraViolet Cyber | Account Executive | Cybersecurity Services (Southeast Territory) | Cybersecurity | Maybe | North Carolina | North Carolina | 2026-10-26 17:00 | [Apply](https://jobs.lever.co/uvcyber/f65b7921-2189-4cf4-8dc3-1d65cee96b07) |
 | UltraViolet Cyber | Senior Account Executive | Cybersecurity Services | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-29 21:52 | [Apply](https://jobs.lever.co/uvcyber/b5129f2d-8fd7-4c74-b903-53e6ea8bbdcf) |
 | UltraViolet Cyber | Security Engineer (Microsoft Defender) | Cybersecurity | Maybe | Virginia | Arlington, VA | 2026-11-06 22:35 | [Apply](https://jobs.lever.co/uvcyber/bfb7cc89-527f-4e38-9713-c9fd401dadf9) |
@@ -273,10 +268,12 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | Zscaler | Architect, Software Development  (Layer 7 Security & Proxy) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5239093007) |
 | Zscaler | Principal Security & Privacy Compliance Architect | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5292785007) |
 | Zscaler | Principal Software Development Engineer (Layer 7 Security & Proxy) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5279376007) |
+| Zscaler | Product Marketing Manager - ThreatLabz | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 20:41 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5304063007) |
 | Zscaler | Sr Staff Software Engineer (Layer 7 Security & Proxy) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5279380007) |
 | Zscaler | Staff Security Engineer (Identity & Access Systems) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5263590007) |
 | Zscaler | Staff Software Development Engineer- AI Security (Go/Rust/Python) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5219189007) |
 | Zscaler | Senior Staff Security Researcher | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5267237007) |
+| Zscaler | Staff DevOps Engineer - Platform Engineering (AI Security) | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-11-30 22:24 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5298629007) |
 | Zscaler | Detection Analyst | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - D.C., USA; Remote - Georgia, USA; Remote - New York, USA; Remote - North Carolina, USA; Remote - Texas, USA; Remote - USA; Remote - Washington, USA; Santa Clara, California, USA; USA - Update Location | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5219486007) |
 | Zscaler | Manager, MDR & Threat Hunting | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA; USA - Update Location | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5249895007) |
 | Zscaler | Principal Threat Researcher | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5243486007) |
@@ -309,6 +306,7 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | Tenable | IT Support Engineer (Hybrid - Columbia MD) | IT / On-Ramp | Yes | Maryland | US - Headquarters - Maryland - Columbia | 2026-11-12 15:37 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5480632008) |
 | Abnormal Security | L1 Technical Support Engineer (Spanish-Speaking) | IT / On-Ramp | Maybe | Remote (US) | Remote - USA | 2026-11-10 09:59 | [Apply](https://abnormal.ai/careers/jobs/8180130003?gh_jid=8180130003) |
 | Axonius | Technical Support Engineer (SkillBridge: On-the-job training) | IT / On-Ramp | Maybe | Remote (US) | Remote US | 2026-11-30 19:00 | [Apply](https://www.axonius.com/company/careers/open-jobs?gh_jid=8009643003) |
+| Brex | Support Specialist | IT / On-Ramp | Maybe | Utah | Salt Lake City, Utah, United States | 2026-11-30 15:37 | [Apply](https://www.brex.com/careers/8966011002?gh_jid=8966011002) |
 | Cloudflare | Technical Support Engineer, Application Services | IT / On-Ramp | Maybe | Indiana | In-Office | 2026-11-09 19:03 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8229993?gh_jid=8229993) |
 | Databricks | Sr Designated Support Engineer | IT / On-Ramp | Maybe | California, New York, Texas, Washington | New York; Plano, Texas; San Francisco, California; Seattle, Washington | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7839474002) |
 | Databricks | Sr. Manager – Data & AI Support Engineering | IT / On-Ramp | Maybe | Texas | Plano, Texas | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7914730002) |
@@ -336,4 +334,5 @@ _Last updated 2026-12-01 03:43 ET — 333 roles from 88 company boards · 9 new 
 | Verkada | Technical Support Engineering Manager | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5144834007) |
 | Verkada | Technical Support Engineer - University Graduate 2026 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4715534007) |
 | Verkada | Technical Support Engineer - University Graduate 2027 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-11-24 16:23 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5121488007) |
+| Wiz | Manager of Applied AI, Solutions Support Engineering | IT / On-Ramp | Maybe | Remote (US) | Remote - USA | 2026-11-30 12:50 | [Apply](https://www.wiz.io/careers/job/4719843006/:title?gh_jid=4719843006) |
 | Wiz | Solutions Support Engineer - US East | IT / On-Ramp | Maybe | Remote (US) | Remote - USA | 2026-11-20 08:45 | [Apply](https://www.wiz.io/careers/job/4721575006/:title?gh_jid=4721575006) |
