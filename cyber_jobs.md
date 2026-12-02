@@ -1,13 +1,9 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-02 11:41 ET — 332 roles from 88 company boards · 4 new since last run_
+_Last updated 2026-12-02 14:19 ET — 332 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| Coinbase | Sr. Manager, Platform and Detection Engineering 🆕 | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-01 20:33 | [Apply](https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808) |
-| Fastly | Senior Security Engineer - Vulnerability Management 🆕 | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-12-01 12:56 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8412456) |
-| Fastly | Staff Security Engineer - Application Security 🆕 | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-12-01 12:13 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8412485) |
-| Veracode | AI Security Engineer 🆕 | Cybersecurity | Maybe | Remote (US) | Burlington, MA OR US Remote | 2026-12-01 12:29 | [Apply](https://www.veracode.com/career/job?gh_jid=8963033002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -57,6 +53,7 @@ _Last updated 2026-12-02 11:41 ET — 332 roles from 88 company boards · 4 new 
 | Coinbase | Security Engineer, Corporate Security | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-01 12:17 | [Apply](https://www.coinbase.com/careers/positions/8319444?gh_jid=8319444) |
 | Coinbase | Senior Security Engineer, Corporate Security | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-01 12:17 | [Apply](https://www.coinbase.com/careers/positions/8319448?gh_jid=8319448) |
 | Coinbase | Senior Threat Intelligence Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-10-30 11:12 | [Apply](https://www.coinbase.com/careers/positions/8209803?gh_jid=8209803) |
+| Coinbase | Sr. Manager, Platform and Detection Engineering | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-01 20:33 | [Apply](https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808) |
 | Coinbase | Threat Intelligence Platform Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-10-30 11:06 | [Apply](https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619) |
 | Coinbase | Product Security Engineer, Offensive Security | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-12-01 12:17 | [Apply](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654) |
 | Databricks | Principal Security Field Engineer | Cybersecurity | Maybe | California | Remote - California | 2026-11-19 16:47 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002) |
@@ -96,9 +93,9 @@ _Last updated 2026-12-02 11:41 ET — 332 roles from 88 company boards · 4 new 
 | Datadog | Senior Manager, Product Design - Security | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
 | Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
@@ -112,7 +109,9 @@ _Last updated 2026-12-02 11:41 ET — 332 roles from 88 company boards · 4 new 
 | Fastly | Senior Software Engineer, Edge Security | Cybersecurity | Maybe | California | San Francisco, CA | 2026-10-30 11:42 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8334023) |
 | Fastly | Senior Manager, Engineering - Platform Security | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-10-30 08:46 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=7901940) |
 | Fastly | Senior Security Engineer - Detection Engineering | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-10-30 08:56 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8257627) |
+| Fastly | Senior Security Engineer - Vulnerability Management | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-12-01 12:56 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8412456) |
 | Fastly | Senior Software Engineer, Platform Security | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-10-30 08:56 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8260015) |
+| Fastly | Staff Security Engineer - Application Security | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-12-01 12:13 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8412485) |
 | GuidePoint Security | Network Security Engineer | Cybersecurity | Maybe | Maryland, Virginia, Washington DC | DC, MD, VA | 2026-08-11 13:51 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6020492004?gh_jid=6020492004) |
 | GuidePoint Security | AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-29 11:42 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6030474004?gh_jid=6030474004) |
 | GuidePoint Security | AI Security Engineer - North Central region (Remote in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-23 12:38 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6216717004?gh_jid=6216717004) |
@@ -251,6 +250,7 @@ _Last updated 2026-12-02 11:41 ET — 332 roles from 88 company boards · 4 new 
 | UltraViolet Cyber | Senior Account Executive | Cybersecurity Services | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-29 21:52 | [Apply](https://jobs.lever.co/uvcyber/b5129f2d-8fd7-4c74-b903-53e6ea8bbdcf) |
 | UltraViolet Cyber | Security Engineer (Microsoft Defender) | Cybersecurity | Maybe | Virginia | Arlington, VA | 2026-11-06 22:35 | [Apply](https://jobs.lever.co/uvcyber/bfb7cc89-527f-4e38-9713-c9fd401dadf9) |
 | UltraViolet Cyber | Senior Information Systems Security Officer (TS/SCI) | Cybersecurity | Maybe | Washington | Washington, DC | 2026-11-20 15:31 | [Apply](https://jobs.lever.co/uvcyber/92f541a2-4a28-44a3-b0a3-219ff1552b1f) |
+| Veracode | AI Security Engineer | Cybersecurity | Maybe | Remote (US) | Burlington, MA OR US Remote | 2026-12-01 12:29 | [Apply](https://www.veracode.com/career/job?gh_jid=8963033002) |
 | Verkada | Embedded Linux Security Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4129347007) |
 | Verkada | GRC Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-11-23 18:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5234231007) |
 | Verkada | Lead Product Manager, Perimeter & Intrusion Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5205130007) |
