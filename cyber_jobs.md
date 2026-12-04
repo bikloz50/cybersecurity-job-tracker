@@ -1,14 +1,10 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-04 21:26 ET — 324 roles from 88 company boards · 5 new since last run_
+_Last updated 2026-12-04 23:39 ET — 325 roles from 88 company boards · 1 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| GuidePoint Security | PKI & Cryptography Engineer - North Central region 🆕 | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-04 15:05 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6281124004?gh_jid=6281124004) |
-| Keeper Security | Senior Sales Engineer, Identity Security 🆕 | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-04 14:41 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4534954009) |
-| Palantir | Industrial Security Specialist 🆕 | Cybersecurity | Maybe | Washington | Washington, D.C. | 2024-03-13 19:26 | [Apply](https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9) |
-| Verkada | Customer Success Manager – Federal Executive Protection and Residential Security 🆕 | Cybersecurity | Maybe | Washington | Washington, D.C. United States | 2026-12-04 13:52 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5317243007) |
-| Dropbox | Senior Developer Support Engineer, Object Storage 🆕 | IT / On-Ramp | Maybe | Remote (US) | Remote - US: Select locations | 2026-12-04 11:44 | [Apply](https://jobs.dropbox.com/listing/8430025?gh_jid=8430025) |
+| Wiz | Solutions Support Engineer - US East 🆕 | IT / On-Ramp | Maybe | Remote (US) | Remote - USA | 2026-12-04 18:21 | [Apply](https://www.wiz.io/careers/job/4721575006/:title?gh_jid=4721575006) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -121,6 +117,7 @@ _Last updated 2026-12-04 21:26 ET — 324 roles from 88 company boards · 5 new 
 | GuidePoint Security | DevSecOps Presales Solutions Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-20 11:38 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6228770004?gh_jid=6228770004) |
 | GuidePoint Security | Fortinet Network Security Engineer - North Central region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-21 15:54 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6231190004?gh_jid=6231190004) |
 | GuidePoint Security | Microsoft Security Engineer- Remote (Anywhere in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-09-24 17:22 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6208024004?gh_jid=6208024004) |
+| GuidePoint Security | PKI & Cryptography Engineer - North Central region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-04 15:05 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6281124004?gh_jid=6281124004) |
 | GuidePoint Security | Principal Consultant, Data Governance - Remote (Anywhere in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-16 10:27 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6262445004?gh_jid=6262445004) |
 | GuidePoint Security | SecOps Security Architect - North Central region (Remote in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 17:08 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6193107004?gh_jid=6193107004) |
 | GuidePoint Security | Security Architect - Active Directory (Remote in the US) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-19 14:26 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6220013004?gh_jid=6220013004) |
@@ -148,6 +145,7 @@ _Last updated 2026-12-04 21:26 ET — 324 roles from 88 company boards · 5 new 
 | Keeper Security | Manager, GTM Governance | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4486988009) |
 | Keeper Security | Senior Linux Engineer, Privileged Access | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4374346009) |
 | Keeper Security | Senior QA Analyst, Privileged Access Management | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4090651009) |
+| Keeper Security | Senior Sales Engineer, Identity Security | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-04 14:41 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4534954009) |
 | Keeper Security | Senior Software Architect, Security Platform | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4470724009) |
 | Keeper Security | Senior Technical Product Manager, Privileged Access Management (PAM) | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4106538009) |
 | Keeper Security | Senior Technical Program Manager, Privileged Access Management | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4385755009) |
@@ -184,6 +182,7 @@ _Last updated 2026-12-04 21:26 ET — 324 roles from 88 company boards · 5 new 
 | Palantir | Technical Program Manager - Security | Cybersecurity | Maybe | New York | New York, NY | 2026-07-20 14:50 | [Apply](https://jobs.lever.co/palantir/b5362bc1-8a07-44e2-9ddc-cb4236aa0f20) |
 | Palantir | Defensive Security Analyst | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-01-08 11:51 | [Apply](https://jobs.lever.co/palantir/bc803bd5-7793-452d-9ae5-9301ee24615a) |
 | Palantir | Forward Deployed Security Engineer - US Government | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-03-09 20:23 | [Apply](https://jobs.lever.co/palantir/22053072-4c22-49c4-8299-28e107ceeb98) |
+| Palantir | Industrial Security Specialist | Cybersecurity | Maybe | Washington | Washington, D.C. | 2024-03-13 19:26 | [Apply](https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9) |
 | Palantir | Information Security Engineer - Infrastructure Security | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-04-16 00:15 | [Apply](https://jobs.lever.co/palantir/4bfef5e0-6689-4db8-9ffe-ab6df6836845) |
 | Palantir | Information Security Engineer - Insider Risk | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-04-14 14:32 | [Apply](https://jobs.lever.co/palantir/b0e1823a-fbe7-4c9d-a4d3-a1e738db2589) |
 | Palantir | Operations Analyst - US Government Security | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-10-16 14:07 | [Apply](https://jobs.lever.co/palantir/a468565d-8502-4baf-8788-b7ffe233b725) |
@@ -260,6 +259,7 @@ _Last updated 2026-12-04 21:26 ET — 324 roles from 88 company boards · 5 new 
 | Verkada | Staff+ Security Engineer, Product Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5167607007) |
 | Verkada | Staff Software Engineer - Detection and Response Platform | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5143766007) |
 | Verkada | Staff+ Software Engineer, Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5226046007) |
+| Verkada | Customer Success Manager – Federal Executive Protection and Residential Security | Cybersecurity | Maybe | Washington | Washington, D.C. United States | 2026-12-04 13:52 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5317243007) |
 | Wiz | Chief of Staff - Office of the Chief Security Sales Officer | Cybersecurity | Maybe | New York | New York City | 2026-11-20 08:45 | [Apply](https://www.wiz.io/careers/job/4719423006/:title?gh_jid=4719423006) |
 | Wiz | Global Leader, Customer Engineering, Google Cloud Security | Cybersecurity | Maybe | New York | New York City | 2026-12-03 07:11 | [Apply](https://www.wiz.io/careers/job/4730516006/:title?gh_jid=4730516006) |
 | Wiz | Threat Detection Researcher (Windows/Linux/MacOS) | Cybersecurity | Maybe | New York | New York City | 2026-11-20 08:45 | [Apply](https://www.wiz.io/careers/job/4693950006/:title?gh_jid=4693950006) |
@@ -306,6 +306,7 @@ _Last updated 2026-12-04 21:26 ET — 324 roles from 88 company boards · 5 new 
 | Databricks | Sr. Manager – Data & AI Support Engineering | IT / On-Ramp | Maybe | Texas | Plano, Texas | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7914730002) |
 | Databricks | Senior Support Engineer (GovOps) | IT / On-Ramp | Maybe | Virginia | McLean, Virginia | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8798215002) |
 | Datadog | Manager I, Premier Support Engineering - Denver | IT / On-Ramp | Maybe | Colorado | Denver, Colorado, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8083563/?gh_jid=8083563) |
+| Dropbox | Senior Developer Support Engineer, Object Storage | IT / On-Ramp | Maybe | Remote (US) | Remote - US: Select locations | 2026-12-04 11:44 | [Apply](https://jobs.dropbox.com/listing/8430025?gh_jid=8430025) |
 | Keeper Security | Director of IT Operations | IT / On-Ramp | Maybe | California | El Dorado Hills, California, United States | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4486507009) |
 | Keeper Security | Bilingual Systems Support Engineer, Spanish (Wednesday - Sunday) | IT / On-Ramp | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4504018009) |
 | Keeper Security | Consumer Support Specialist (Weekend Shift, Sunday - Thursday) | IT / On-Ramp | Maybe | Remote (US) | Remote, US | 2026-12-01 18:18 | [Apply](https://job-boards.greenhouse.io/keepersecurity/jobs/4412808009) |
@@ -319,7 +320,7 @@ _Last updated 2026-12-04 21:26 ET — 324 roles from 88 company boards · 5 new 
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-03 19:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961305002) |
 | Stripe | Credit Operations Analyst | IT / On-Ramp | Maybe | Georgia, Illinois | Chicago, IL; Atlanta, GA; Toronto, Canada | 2026-11-19 12:12 | [Apply](https://stripe.com/jobs/search?gh_jid=8354560) |
 | Stripe | Product Support Specialist | IT / On-Ramp | Maybe | New York | Chicago, New York | 2026-11-19 12:12 | [Apply](https://stripe.com/jobs/search?gh_jid=8148497) |
-| Trace3 | System Administrator II | IT / On-Ramp | Maybe | Colorado | Colorado Springs, CO | 2026-12-04 12:36 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8155504?gh_jid=8155504) |
+| Trace3 | System Administrator II | IT / On-Ramp | Maybe | Colorado | Colorado Springs, CO | 2026-12-04 18:25 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8155504?gh_jid=8155504) |
 | Trace3 | IT Support Specialist II | IT / On-Ramp | Maybe | Texas | Houston, TX | 2026-12-03 14:26 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8208513?gh_jid=8208513) |
 | Verkada | Senior Technical Support Engineer | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4997665007) |
 | Verkada | Technical Support Engineer | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-11-23 12:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5063200007) |
