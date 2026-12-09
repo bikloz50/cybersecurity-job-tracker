@@ -1,28 +1,19 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new since last run_
+_Last updated 2026-12-09 02:18 ET — 332 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| GuidePoint Security | Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) 🆕 | Cybersecurity | Yes | Remote (US) | Remote | 2026-12-08 06:52 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004) |
-| Tenable | Associate Pre-Sales Engineer - Cybersecurity 🆕 | Cybersecurity | Yes | Remote (US) | US - Remote | 2026-12-08 09:56 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5504997008) |
-| Affirm | Security Risk Management Operations Lead, Third Party Program 🆕 | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-08 09:41 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8209365003) |
-| Datadog | Director, Enterprise Security Sales 🆕 | Cybersecurity | Maybe | Massachusetts, New York | Boston, Massachusetts, USA; New York, New York, USA | 2026-12-08 12:44 | [Apply](https://careers.datadoghq.com/detail/8372066/?gh_jid=8372066) |
-| Palantir | Endpoint Systems Engineer 🆕 | Cybersecurity | Maybe | New York | New York, NY | 2019-02-13 21:54 | [Apply](https://jobs.lever.co/palantir/f28561f3-58a8-459e-a709-779db6b4beb5) |
-| Palantir | Endpoint Systems Engineer 🆕 | Cybersecurity | Maybe | Washington | Washington, D.C. | 2019-02-19 22:22 | [Apply](https://jobs.lever.co/palantir/2b6793b8-2516-4700-a5b5-a66d86680d2a) |
-| Tanium | Threat Hunter 🆕 | Cybersecurity | Maybe | Virginia | Reston, VA (Hybrid) | 2026-12-08 17:17 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8447860) |
-| UltraViolet Cyber | Senior SOC Analyst 🆕 | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-08 19:31 | [Apply](https://jobs.lever.co/uvcyber/3e7ef730-ee74-43e2-9170-76de31c042b9) |
-| Palantir | Support Engineer 🆕 | IT / On-Ramp | Maybe | Florida | Miami, FL | 2026-12-08 16:36 | [Apply](https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a) |
-| Palantir | Support Engineer 🆕 | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2026-12-08 16:45 | [Apply](https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634) |
-| Palantir | Support Specialist 🆕 | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2022-09-06 22:07 | [Apply](https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
 | Coinbase | Security Engineer Intern | Cybersecurity | Yes | New York | Hybrid - New York, NY | 2026-11-25 16:43 | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
+| GuidePoint Security | Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Yes | Remote (US) | Remote | 2026-12-08 06:52 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004) |
 | Huntress | Security Operations Analyst - West Coast/Mountain Shift | Cybersecurity | Yes | Remote (US) | Remote US | 2026-12-04 14:53 | [Apply](https://job-boards.greenhouse.io/huntress/jobs/7743188003) |
 | Palantir | Information Security Engineer, Internship | Cybersecurity | Yes | New York | New York, NY | 2022-08-03 19:25 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
 | Tanium | Cloud Security Intern | Cybersecurity | Yes | North Carolina | Durham, NC (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176398) |
 | Tenable | Information Security Analyst | Cybersecurity | Yes | Maryland | US - Headquarters - Maryland - Columbia | 2026-11-18 10:38 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5460006008) |
+| Tenable | Associate Pre-Sales Engineer - Cybersecurity | Cybersecurity | Yes | Remote (US) | US - Remote | 2026-12-08 09:56 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5504997008) |
 | Trace3 | Security Intern | Cybersecurity | Yes | California | Irvine, CA, United States | 2026-12-03 14:26 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8274792?gh_jid=8274792) |
 | UltraViolet Cyber | Cybersecurity Analyst | Cybersecurity | Yes | Oregon | Portland, OR | 2026-11-25 19:27 | [Apply](https://jobs.lever.co/uvcyber/26da3562-f84c-4f5c-b20c-7cd2f0f88b30) |
 | GuidePoint Security | Strategic Security Advisor (New England) - Northeast region | Cybersecurity | Yes (desc) | Remote (US) | Remote | 2026-10-14 16:34 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6020620004?gh_jid=6020620004) |
@@ -31,6 +22,7 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Rubrik | Software Engineer - Product Platform Security | Cybersecurity | Yes (desc) | California | Palo Alto, CA | 2026-12-01 14:29 | [Apply](https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737) |
 | Adyen | Systems Specialist, Physical Safety and Security | Cybersecurity | Maybe | New York | New York | 2026-12-08 07:04 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8263972) |
 | Affirm | Security Risk Management Lead | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-01 14:26 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/7718808003) |
+| Affirm | Security Risk Management Operations Lead, Third Party Program | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-08 09:41 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8209365003) |
 | Affirm | Senior Manager, Security Incident Response | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-01 14:26 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8045376003) |
 | Affirm | Staff Security Engineer, Enterprise AI | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-01 14:26 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/7994553003) |
 | Brex | Senior GRC Engineer | Cybersecurity | Maybe | California | San Francisco, California, United States | 2026-12-02 15:52 | [Apply](https://www.brex.com/careers/8943782002?gh_jid=8943782002) |
@@ -83,6 +75,7 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | California | San Francisco, California, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8243668/?gh_jid=8243668) |
 | Datadog | Senior Product Marketing Manager - Incident Response | Cybersecurity | Maybe | California, New York | New York, New York, USA; San Francisco, California, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8121553/?gh_jid=8121553) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Illinois | Chicago, Illinois, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8237332/?gh_jid=8237332) |
+| Datadog | Director, Enterprise Security Sales | Cybersecurity | Maybe | Massachusetts, New York | Boston, Massachusetts, USA; New York, New York, USA | 2026-12-08 12:44 | [Apply](https://careers.datadoghq.com/detail/8372066/?gh_jid=8372066) |
 | Datadog | Director, Product Design - Cloud Security | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-03 13:43 | [Apply](https://careers.datadoghq.com/detail/8443296/?gh_jid=8443296) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/7129425/?gh_jid=7129425) |
 | Datadog | Group Product Manager - Code Security | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-02 16:50 | [Apply](https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006) |
@@ -90,8 +83,8 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Datadog | Manager I, Engineering - Anomaly Detection | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8259839/?gh_jid=8259839) |
 | Datadog | Manager I, Engineering - Zero Trust Networking | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419) |
 | Datadog | Senior Manager, Product Design - Security | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102) |
-| Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
+| Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-11-05 12:12 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
@@ -182,6 +175,7 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Palantir | Security Systems Engineer | Cybersecurity | Maybe | California | Palo Alto, CA | 2016-12-08 22:18 | [Apply](https://jobs.lever.co/palantir/a9788f77-d6d2-4ef9-9d57-7002d587b84f) |
 | Palantir | Senior Identity Security Engineer | Cybersecurity | Maybe | California | Palo Alto, CA | 2026-05-28 21:17 | [Apply](https://jobs.lever.co/palantir/bb7af139-064c-4a59-a784-9ba8c4324d21) |
 | Palantir | Security Systems Engineer | Cybersecurity | Maybe | Colorado | Denver, CO | 2018-11-13 19:28 | [Apply](https://jobs.lever.co/palantir/8704b8c0-80b3-48b1-a82c-939994a0316c) |
+| Palantir | Endpoint Systems Engineer | Cybersecurity | Maybe | New York | New York, NY | 2019-02-13 21:54 | [Apply](https://jobs.lever.co/palantir/f28561f3-58a8-459e-a709-779db6b4beb5) |
 | Palantir | Information Security Engineer - Infrastructure Security | Cybersecurity | Maybe | New York | New York, NY | 2026-04-16 00:16 | [Apply](https://jobs.lever.co/palantir/1e77a5e8-9843-4516-a186-7c24f0ff07a0) |
 | Palantir | Information Security Engineer - Insider Risk | Cybersecurity | Maybe | New York | New York, NY | 2026-04-14 14:31 | [Apply](https://jobs.lever.co/palantir/2127f3af-1fb3-4aa3-9aa1-eb06967e0166) |
 | Palantir | Security Systems Engineer | Cybersecurity | Maybe | New York | New York, NY | 2018-08-23 18:23 | [Apply](https://jobs.lever.co/palantir/fdbc68df-8817-49dc-96f3-18a53f4fcd4c) |
@@ -189,6 +183,7 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Palantir | Supply Chain Security Analyst | Cybersecurity | Maybe | New York | New York, NY | 2021-10-20 08:05 | [Apply](https://jobs.lever.co/palantir/7600fb76-e25e-418c-bf83-d2b1444f2dc6) |
 | Palantir | Technical Program Manager - Security | Cybersecurity | Maybe | New York | New York, NY | 2026-07-20 14:50 | [Apply](https://jobs.lever.co/palantir/b5362bc1-8a07-44e2-9ddc-cb4236aa0f20) |
 | Palantir | Defensive Security Analyst | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-01-08 11:51 | [Apply](https://jobs.lever.co/palantir/bc803bd5-7793-452d-9ae5-9301ee24615a) |
+| Palantir | Endpoint Systems Engineer | Cybersecurity | Maybe | Washington | Washington, D.C. | 2019-02-19 22:22 | [Apply](https://jobs.lever.co/palantir/2b6793b8-2516-4700-a5b5-a66d86680d2a) |
 | Palantir | Forward Deployed Security Engineer - US Government | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-03-09 20:23 | [Apply](https://jobs.lever.co/palantir/22053072-4c22-49c4-8299-28e107ceeb98) |
 | Palantir | Industrial Security Specialist | Cybersecurity | Maybe | Washington | Washington, D.C. | 2024-03-13 19:26 | [Apply](https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9) |
 | Palantir | Information Security Engineer - Infrastructure Security | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-04-16 00:15 | [Apply](https://jobs.lever.co/palantir/4bfef5e0-6689-4db8-9ffe-ab6df6836845) |
@@ -229,9 +224,10 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Tanium | Senior Software Engineer, AI Security | Cybersecurity | Maybe | North Carolina, Texas, Washington | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8357200) |
 | Tanium | Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8335066) |
 | Tanium | Senior Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8250452) |
+| Tanium | Threat Hunter | Cybersecurity | Maybe | Virginia | Reston, VA (Hybrid) | 2026-12-08 17:17 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8447860) |
 | Tenable | AI Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5468272008) |
-| Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5454389008) |
 | Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5474498008) |
+| Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5454389008) |
 | Tenable | Director, Global Government Affairs (SLED) - Cybersecurity | Cybersecurity | Maybe | Remote (US) | US - Remote - DC, US - Remote - Virginia , US - Headquarters - Maryland - Columbia | 2026-10-29 16:57 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5467527008) |
 | Tenable | Security Engineer (Pre-Sales) DFW Area | Cybersecurity | Maybe | Remote (US) | US - Remote - Texas - DFW Area | 2026-11-20 14:09 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5491081008) |
 | Trace3 | GTM Forecasting & Pipeline Governance Manager | Cybersecurity | Maybe | California | Irvine, CA, United States | 2026-12-03 14:26 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8360648?gh_jid=8360648) |
@@ -249,6 +245,7 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | UltraViolet Cyber | IAM Security Engineer | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 21:52 | [Apply](https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa) |
 | UltraViolet Cyber | Account Executive | Cybersecurity Services (Southeast Territory) | Cybersecurity | Maybe | North Carolina | North Carolina | 2026-10-26 17:00 | [Apply](https://jobs.lever.co/uvcyber/f65b7921-2189-4cf4-8dc3-1d65cee96b07) |
 | UltraViolet Cyber | Senior Account Executive | Cybersecurity Services | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-29 21:52 | [Apply](https://jobs.lever.co/uvcyber/b5129f2d-8fd7-4c74-b903-53e6ea8bbdcf) |
+| UltraViolet Cyber | Senior SOC Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-08 19:31 | [Apply](https://jobs.lever.co/uvcyber/3e7ef730-ee74-43e2-9170-76de31c042b9) |
 | UltraViolet Cyber | AWS Cloud Security Engineer (Top Secret) | Cybersecurity | Maybe | Virginia | Springfield, VA | 2026-06-11 17:03 | [Apply](https://jobs.lever.co/uvcyber/f36312c5-6c6a-43fc-a6ee-720aca413a78) |
 | UltraViolet Cyber | Senior Information Systems Security Officer (TS/SCI) | Cybersecurity | Maybe | Washington | Washington, DC | 2026-11-20 15:31 | [Apply](https://jobs.lever.co/uvcyber/92f541a2-4a28-44a3-b0a3-219ff1552b1f) |
 | Veracode | AI Security Engineer | Cybersecurity | Maybe | Remote (US) | Burlington, MA OR US Remote | 2026-12-08 15:28 | [Apply](https://www.veracode.com/career/job?gh_jid=8963033002) |
@@ -279,7 +276,6 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Zscaler | Staff Software Development Engineer- AI Security (Go/Rust/Python) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5219189007) |
 | Zscaler | Senior Staff Security Researcher | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5267237007) |
 | Zscaler | Staff DevOps Engineer - Platform Engineering (AI Security) | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-11-30 22:24 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5298629007) |
-| Zscaler | Detection Analyst | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - D.C., USA; Remote - Georgia, USA; Remote - New York, USA; Remote - North Carolina, USA; Remote - Texas, USA; Remote - USA; Remote - Washington, USA; Santa Clara, California, USA; USA - Update Location | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5219486007) |
 | Zscaler | Manager, MDR & Threat Hunting | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA; USA - Update Location | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5249895007) |
 | Zscaler | Principal Threat Researcher | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5243486007) |
 | Zscaler | Staff Threat Researcher | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA; USA - Update Location | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5243488007) |
@@ -300,8 +296,8 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | Zscaler | Principal AI Security Specialist - Federal | Cybersecurity | Maybe | Remote (US), Virginia | McLean, Virginia, USA; Remote - D.C., USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5174765007) |
 | Zscaler | Federal SOC Leader | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-11-30 15:55 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5202105007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-03 12:58 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200385007) |
-| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-03 12:59 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-03 12:59 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
+| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-03 12:59 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
 | Zscaler | Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-03 12:59 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200278007) |
 | Cloudflare | IT Operations Specialist I | IT / On-Ramp | Yes | Indiana | In-Office | 2026-12-04 14:24 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
@@ -323,7 +319,10 @@ _Last updated 2026-12-08 23:59 ET — 333 roles from 88 company boards · 11 new
 | MongoDB | Manager, IT Support | IT / On-Ramp | Maybe | New York | New York City | 2026-12-08 14:28 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8360183) |
 | Netskope | Director, IT Service Desk | IT / On-Ramp | Maybe | California | Santa Clara, California, United States | 2026-11-13 16:40 | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8334837) |
 | Netskope | Director, IT Service Desk | IT / On-Ramp | Maybe | Missouri | Saint Louis, Missouri, United States | 2026-11-13 16:40 | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8353043) |
+| Palantir | Support Engineer | IT / On-Ramp | Maybe | Florida | Miami, FL | 2026-12-08 16:36 | [Apply](https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a) |
 | Palantir | Support Engineer | IT / On-Ramp | Maybe | New York | New York, NY | 2026-05-19 18:25 | [Apply](https://jobs.lever.co/palantir/838bce97-415d-4cdc-95ea-904005feb131) |
+| Palantir | Support Engineer | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2026-12-08 16:45 | [Apply](https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634) |
+| Palantir | Support Specialist | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2022-09-06 22:07 | [Apply](https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a) |
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-03 19:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961305002) |
 | Stripe | Credit Operations Analyst | IT / On-Ramp | Maybe | Georgia, Illinois | Chicago, IL; Atlanta, GA; Toronto, Canada | 2026-12-08 10:06 | [Apply](https://stripe.com/jobs/search?gh_jid=8354560) |
 | Stripe | Product Support Specialist | IT / On-Ramp | Maybe | New York | Chicago, New York | 2026-11-19 12:12 | [Apply](https://stripe.com/jobs/search?gh_jid=8148497) |
