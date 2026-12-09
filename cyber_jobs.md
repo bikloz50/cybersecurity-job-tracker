@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-09 02:18 ET — 332 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-09 06:15 ET — 331 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -226,8 +226,8 @@ _Last updated 2026-12-09 02:18 ET — 332 roles from 88 company boards · 0 new 
 | Tanium | Senior Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8250452) |
 | Tanium | Threat Hunter | Cybersecurity | Maybe | Virginia | Reston, VA (Hybrid) | 2026-12-08 17:17 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8447860) |
 | Tenable | AI Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5468272008) |
-| Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5474498008) |
 | Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5454389008) |
+| Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5474498008) |
 | Tenable | Director, Global Government Affairs (SLED) - Cybersecurity | Cybersecurity | Maybe | Remote (US) | US - Remote - DC, US - Remote - Virginia , US - Headquarters - Maryland - Columbia | 2026-10-29 16:57 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5467527008) |
 | Tenable | Security Engineer (Pre-Sales) DFW Area | Cybersecurity | Maybe | Remote (US) | US - Remote - Texas - DFW Area | 2026-11-20 14:09 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5491081008) |
 | Trace3 | GTM Forecasting & Pipeline Governance Manager | Cybersecurity | Maybe | California | Irvine, CA, United States | 2026-12-03 14:26 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8360648?gh_jid=8360648) |
@@ -301,7 +301,6 @@ _Last updated 2026-12-09 02:18 ET — 332 roles from 88 company boards · 0 new 
 | Zscaler | Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-03 12:59 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200278007) |
 | Cloudflare | IT Operations Specialist I | IT / On-Ramp | Yes | Indiana | In-Office | 2026-12-04 14:24 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
-| New Relic | Desktop Support Technician | IT / On-Ramp | Yes | California | San Francisco, California, USA | 2026-11-20 11:20 | [Apply](https://job-boards.greenhouse.io/newrelic/jobs/5444698008) |
 | Tenable | IT Support Engineer (Hybrid - Columbia MD) | IT / On-Ramp | Yes | Maryland | US - Headquarters - Maryland - Columbia | 2026-11-12 15:37 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5480632008) |
 | Axonius | Technical Support Engineer (SkillBridge: On-the-job training) | IT / On-Ramp | Maybe | Remote (US) | Remote US | 2026-11-30 19:00 | [Apply](https://www.axonius.com/company/careers/open-jobs?gh_jid=8009643003) |
 | Cloudflare | Technical Support Engineer, Application Services | IT / On-Ramp | Maybe | Indiana | In-Office | 2026-12-04 14:24 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8229993?gh_jid=8229993) |
