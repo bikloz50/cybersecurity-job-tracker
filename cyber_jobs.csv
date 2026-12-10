@@ -1,20 +1,8 @@
 company,title,category,entry_level,states,location,updated,url,is_new
-Brex,GRC Engineer II,Cybersecurity,Maybe,California,"San Francisco, California, United States",2026-12-09 19:29,https://www.brex.com/careers/8980162002?gh_jid=8980162002,True
-Brex,GRC Engineer II,Cybersecurity,Maybe,New York,"New York, New York, United States",2026-12-09 19:28,https://www.brex.com/careers/8978901002?gh_jid=8978901002,True
-Brex,GRC Engineer II,Cybersecurity,Maybe,Washington,"Seattle, Washington, United States",2026-12-09 19:29,https://www.brex.com/careers/8980161002?gh_jid=8980161002,True
-Coinbase,"Lead Analyst, Insider Threat",Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-09 22:50,https://www.coinbase.com/careers/positions/8439393?gh_jid=8439393,True
-GuidePoint Security,"Strategic Security Advisor - Heartland region (Remote in Denver, CO)",Cybersecurity,Maybe,Colorado,"Denver, CO",2026-12-09 11:21,https://boards.greenhouse.io/guidepointsecurity/jobs/6285197004?gh_jid=6285197004,True
-MongoDB,"Senior Product Security Engineer, Assessments",Cybersecurity,Maybe,New York,New York City; Seattle; United States,2026-12-09 09:53,https://www.mongodb.com/careers/job/?gh_jid=8440513,True
-New Relic,Senior Technical Program Manager - Security & Identity,Cybersecurity,Maybe,"Arizona, Colorado, Florida, Georgia, Illinois, Michigan, Nevada, Ohio, Oregon, South Carolina, Texas, Wisconsin","Atlanta, Georgia, USA; Austin, Texas, USA; Boulder, Colorado, USA; Charleston, South Carolina, USA; Chicago, Illinois, USA; Cleveland, Ohio, USA; Columbus, Ohio, USA; Dallas, Texas, USA; Detroit, Michigan, USA; Houston, Texas, USA; Indianapolis, Indiana, USA; Las Vegas, Nevada, USA; Madison, Wisconsin, USA; Orlando, Florida, USA; Phoenix, Arizona, USA; Portland, Oregon, USA; Reno, Nevada, USA",2026-12-09 13:30,https://job-boards.greenhouse.io/newrelic/jobs/5316503008,True
-Robinhood,"Software Engineer, AI Security",Cybersecurity,Maybe,"California, Washington","Bellevue, WA; Menlo Park, CA",2026-12-09 14:27,https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185,True
-Tenable,Senior Security Engineer (PreSales) - DoD / IC,Cybersecurity,Maybe,Maryland,US - Headquarters - Maryland - Columbia,2026-12-09 16:48,https://job-boards.greenhouse.io/tenableinc/jobs/5507195008,True
-Twilio,"Senior Security Engineer, Incident Response",Cybersecurity,Maybe,Remote (US),Remote - US,2026-12-09 13:08,https://job-boards.greenhouse.io/twilio/jobs/8065040,True
-Wiz,Technical Escalation & Incident Response Engineer,Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-09 09:16,https://www.wiz.io/careers/job/4717894006/:title?gh_jid=4717894006,True
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,California,"San Francisco, California, United States",2026-12-01 11:18,https://www.brex.com/careers/8957625002?gh_jid=8957625002,False
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,New York,"New York, New York, United States",2026-12-01 11:18,https://www.brex.com/careers/8957623002?gh_jid=8957623002,False
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,Washington,"Seattle, Washington, United States",2026-12-01 11:18,https://www.brex.com/careers/8957626002?gh_jid=8957626002,False
 Coinbase,Security Engineer Intern,Cybersecurity,Yes,New York,"Hybrid - New York, NY",2026-11-25 16:43,https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869,False
-GuidePoint Security,"Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",Cybersecurity,Yes,Remote (US),Remote,2026-12-08 06:52,https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004,False
 Huntress,Security Operations Analyst - West Coast/Mountain Shift,Cybersecurity,Yes,Remote (US),Remote US,2026-12-04 14:53,https://job-boards.greenhouse.io/huntress/jobs/7743188003,False
 Palantir,"Information Security Engineer, Internship",Cybersecurity,Yes,New York,"New York, NY",2022-08-03 19:25,https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb,False
 Tanium,Cloud Security Intern,Cybersecurity,Yes,North Carolina,"Durham, NC (Hybrid)",2026-12-09 10:16,https://job-boards.greenhouse.io/tanium/jobs/8176398,False
@@ -31,8 +19,11 @@ Affirm,Security Risk Management Lead,Cybersecurity,Maybe,Remote (US),Remote US,2
 Affirm,"Security Risk Management Operations Lead, Third Party Program",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-08 09:41,https://job-boards.greenhouse.io/affirm/jobs/8209365003,False
 Affirm,"Senior Manager, Security Incident Response",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-01 14:26,https://job-boards.greenhouse.io/affirm/jobs/8045376003,False
 Affirm,"Staff Security Engineer, Enterprise AI",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-01 14:26,https://job-boards.greenhouse.io/affirm/jobs/7994553003,False
+Brex,GRC Engineer II,Cybersecurity,Maybe,California,"San Francisco, California, United States",2026-12-09 19:29,https://www.brex.com/careers/8980162002?gh_jid=8980162002,False
 Brex,Senior GRC Engineer,Cybersecurity,Maybe,California,"San Francisco, California, United States",2026-12-02 15:52,https://www.brex.com/careers/8943782002?gh_jid=8943782002,False
+Brex,GRC Engineer II,Cybersecurity,Maybe,New York,"New York, New York, United States",2026-12-09 19:28,https://www.brex.com/careers/8978901002?gh_jid=8978901002,False
 Brex,Senior GRC Engineer,Cybersecurity,Maybe,New York,"New York, New York, United States",2026-12-02 15:51,https://www.brex.com/careers/8943620002?gh_jid=8943620002,False
+Brex,GRC Engineer II,Cybersecurity,Maybe,Washington,"Seattle, Washington, United States",2026-12-09 19:29,https://www.brex.com/careers/8980161002?gh_jid=8980161002,False
 Brex,Senior GRC Engineer,Cybersecurity,Maybe,Washington,"Seattle, Washington, United States",2026-12-02 15:51,https://www.brex.com/careers/8943780002?gh_jid=8943780002,False
 Chime,"Product Manager, Trust and Safety",Cybersecurity,Maybe,"California, Illinois","Chicago, IL, USA; San Francisco, CA, USA",2026-11-30 15:04,https://boards.greenhouse.io/chime/jobs/8831472002?gh_jid=8831472002,False
 Chime,"Manager, Product Security",Cybersecurity,Maybe,"California, Illinois, New York","Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",2026-11-30 20:32,https://boards.greenhouse.io/chime/jobs/8526680002?gh_jid=8526680002,False
@@ -44,6 +35,7 @@ Cloudflare,Security Engineer (IAM),Cybersecurity,Maybe,Indiana,In-Office,2026-12
 Cloudflare,"Technical Support Engineer, Zero Trust",Cybersecurity,Maybe,Indiana,In-Office,2026-12-04 14:24,https://boards.greenhouse.io/cloudflare/jobs/8229998?gh_jid=8229998,False
 Coinbase,"Compliance, Threat & Risk Assessment Manager",Cybersecurity,Maybe,Remote (US),Remote - USA,2026-10-30 10:33,https://www.coinbase.com/careers/positions/8064692?gh_jid=8064692,False
 Coinbase,Cyber Defense & Response Engineer,Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-03 15:18,https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388,False
+Coinbase,"Lead Analyst, Insider Threat",Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-09 22:50,https://www.coinbase.com/careers/positions/8439393?gh_jid=8439393,False
 Coinbase,"Security Engineer, Corporate Security",Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-01 12:17,https://www.coinbase.com/careers/positions/8319444?gh_jid=8319444,False
 Coinbase,"Senior Security Engineer, Corporate Security",Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-01 12:17,https://www.coinbase.com/careers/positions/8319448?gh_jid=8319448,False
 Coinbase,Senior Threat Intelligence Engineer,Cybersecurity,Maybe,Remote (US),Remote - USA,2026-10-30 11:12,https://www.coinbase.com/careers/positions/8209803?gh_jid=8209803,False
@@ -89,11 +81,11 @@ Datadog,"Manager, Corporate Security",Cybersecurity,Maybe,New York,"New York, Ne
 Datadog,"Manager I, Engineering - Anomaly Detection",Cybersecurity,Maybe,New York,"New York, New York, USA",2026-11-05 12:12,https://careers.datadoghq.com/detail/8259839/?gh_jid=8259839,False
 Datadog,"Manager I, Engineering - Zero Trust Networking",Cybersecurity,Maybe,New York,"New York, New York, USA",2026-11-05 12:12,https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419,False
 Datadog,"Senior Manager, Product Design - Security",Cybersecurity,Maybe,New York,"New York, New York, USA",2026-11-05 12:12,https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102,False
-Datadog,Enterprise Security Sales Specialist,Cybersecurity,Maybe,Remote (US),"District of Columbia, USA, Remote; North Carolina, USA, Remote",2026-11-05 12:12,https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132,False
 Datadog,Enterprise Security Sales Specialist,Cybersecurity,Maybe,Remote (US),"California, USA, Remote",2026-11-05 12:12,https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245,False
+Datadog,Enterprise Security Sales Specialist,Cybersecurity,Maybe,Remote (US),"District of Columbia, USA, Remote; North Carolina, USA, Remote",2026-11-05 12:12,https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132,False
 Datadog,Senior Security Sales Engineer,Cybersecurity,Maybe,Remote (US),"Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote",2026-11-05 12:12,https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240,False
-Datadog,Senior Security Sales Engineer,Cybersecurity,Maybe,Remote (US),"Illinois, USA, Remote; Texas, USA, Remote",2026-11-05 12:12,https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877,False
 Datadog,Senior Security Sales Engineer,Cybersecurity,Maybe,Remote (US),"California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",2026-11-05 12:12,https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243,False
+Datadog,Senior Security Sales Engineer,Cybersecurity,Maybe,Remote (US),"Illinois, USA, Remote; Texas, USA, Remote",2026-11-05 12:12,https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877,False
 Deepwatch,Lead SOC Analyst,Cybersecurity,Maybe,"Florida, Oregon","Tampa, FL Hybrid or Remote",2026-11-05 17:11,https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005,False
 Deepwatch,Security Analyst III (Afternoons),Cybersecurity,Maybe,"Florida, Oregon","Tampa, FL Hybrid or Remote",2026-11-19 10:00,https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005,False
 Deepwatch,Principal Cyber Advisor,Cybersecurity,Maybe,Remote (US),Remote,2026-11-30 16:20,https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005,False
@@ -110,6 +102,7 @@ Fastly,"Senior Manager, Engineering - Platform Security",Cybersecurity,Maybe,"Ca
 Fastly,Senior Security Engineer - Vulnerability Management,Cybersecurity,Maybe,"California, Colorado, New York","Denver, CO; New York City, NY; San Francisco, CA",2026-12-09 12:53,https://www.fastly.com/about/jobs/apply?gh_jid=8412456,False
 Fastly,"Senior Software Engineer, Platform Security",Cybersecurity,Maybe,"California, Colorado, New York","Denver, CO; New York City, NY; San Francisco, CA",2026-12-09 12:53,https://www.fastly.com/about/jobs/apply?gh_jid=8260015,False
 Fastly,Staff Security Engineer - Application Security,Cybersecurity,Maybe,"California, Colorado, New York","Denver, CO; New York City, NY; San Francisco, CA",2026-12-09 12:53,https://www.fastly.com/about/jobs/apply?gh_jid=8412485,False
+GuidePoint Security,"Strategic Security Advisor - Heartland region (Remote in Denver, CO)",Cybersecurity,Maybe,Colorado,"Denver, CO",2026-12-09 11:21,https://boards.greenhouse.io/guidepointsecurity/jobs/6285197004?gh_jid=6285197004,False
 GuidePoint Security,Network Security Engineer,Cybersecurity,Maybe,"Maryland, Virginia, Washington DC","DC, MD, VA",2026-08-11 13:51,https://boards.greenhouse.io/guidepointsecurity/jobs/6020492004?gh_jid=6020492004,False
 GuidePoint Security,"AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",Cybersecurity,Maybe,Remote (US),Remote,2026-10-29 11:42,https://boards.greenhouse.io/guidepointsecurity/jobs/6030474004?gh_jid=6030474004,False
 GuidePoint Security,AI Security Engineer - North Central region (Remote in the U.S.),Cybersecurity,Maybe,Remote (US),Remote,2026-10-23 12:38,https://boards.greenhouse.io/guidepointsecurity/jobs/6216717004?gh_jid=6216717004,False
@@ -151,11 +144,13 @@ GuidePoint Security,Vectra Detection Engineer,Cybersecurity,Maybe,Virginia,"Rest
 Keeper Security,"Manager, GTM Governance",Cybersecurity,Maybe,Remote (US),"Remote, US",2026-12-01 18:18,https://job-boards.greenhouse.io/keepersecurity/jobs/4486988009,False
 Keeper Security,"Senior Sales Engineer, Identity Security",Cybersecurity,Maybe,Remote (US),"Remote, US",2026-12-04 14:41,https://job-boards.greenhouse.io/keepersecurity/jobs/4534954009,False
 MongoDB,"Principal Software Engineer, Security",Cybersecurity,Maybe,New York,New York City; Seattle; United States,2026-12-08 14:28,https://www.mongodb.com/careers/job/?gh_jid=8274032,False
+MongoDB,"Senior Product Security Engineer, Assessments",Cybersecurity,Maybe,New York,New York City; Seattle; United States,2026-12-09 09:53,https://www.mongodb.com/careers/job/?gh_jid=8440513,False
 MongoDB,"Staff Technical Program Manager, IT Audit & Governance",Cybersecurity,Maybe,New York,Atlanta; Austin; Chicago; Dallas; Denver; Miami; New York City; Philadelphia,2026-12-08 14:28,https://www.mongodb.com/careers/job/?gh_jid=8346181,False
 MongoDB,"Senior Site Reliability Engineer, Infrastructure Security",Cybersecurity,Maybe,"New York, Washington, Washington DC",Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC,2026-12-08 14:28,https://www.mongodb.com/careers/job/?gh_jid=7668289,False
 MongoDB,"Senior Software Engineer (SRE), Infrastructure Security",Cybersecurity,Maybe,"New York, Washington, Washington DC",Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC,2026-12-08 14:28,https://www.mongodb.com/careers/job/?gh_jid=8274765,False
 MongoDB,"Staff Site Reliability Engineer, Infrastructure Security",Cybersecurity,Maybe,"New York, Washington, Washington DC",Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC,2026-12-08 14:28,https://www.mongodb.com/careers/job/?gh_jid=6982487,False
 Netskope,"Sr. Staff Engineer, Cloud Firewall",Cybersecurity,Maybe,California,"Santa Clara, California, United States",2026-10-29 13:42,https://www.netskope.com/company/careers/open-positions/?gh_jid=8329332,False
+New Relic,Senior Technical Program Manager - Security & Identity,Cybersecurity,Maybe,"Arizona, Colorado, Florida, Georgia, Illinois, Michigan, Nevada, Ohio, Oregon, South Carolina, Texas, Wisconsin","Atlanta, Georgia, USA; Austin, Texas, USA; Boulder, Colorado, USA; Charleston, South Carolina, USA; Chicago, Illinois, USA; Cleveland, Ohio, USA; Columbus, Ohio, USA; Dallas, Texas, USA; Detroit, Michigan, USA; Houston, Texas, USA; Indianapolis, Indiana, USA; Las Vegas, Nevada, USA; Madison, Wisconsin, USA; Orlando, Florida, USA; Phoenix, Arizona, USA; Portland, Oregon, USA; Reno, Nevada, USA",2026-12-09 13:30,https://job-boards.greenhouse.io/newrelic/jobs/5316503008,False
 Obsidian Security,Software Engineer - AI Security Product,Cybersecurity,Maybe,California,"Palo Alto, California, USA",2026-10-01 01:00,https://job-boards.greenhouse.io/obsidiansecurity/jobs/5290880008,False
 Okta,"Engineering Manager, Governance Intelligence",Cybersecurity,Maybe,California,"San Francisco, CA, United States",2026-12-08 12:27,https://www.okta.com/company/careers/opportunity/8237524?gh_jid=8237524,False
 Okta,"Engineering Manager, Okta Identity Governance",Cybersecurity,Maybe,California,"San Francisco, California",2026-12-08 12:09,https://www.okta.com/company/careers/opportunity/8107083?gh_jid=8107083,False
@@ -203,6 +198,7 @@ Robinhood,Enterprise Security Intern (Summer 2027),Cybersecurity,Maybe,Californi
 Robinhood,Senior Offensive Security Engineer,Cybersecurity,Maybe,"California, Colorado, New York, Washington","Bellevue, WA; Denver, CO; Menlo Park, CA; New York, NY",2026-10-30 11:08,https://boards.greenhouse.io/robinhood/jobs/8202858?t=gh_src=&gh_jid=8202858,False
 Robinhood,"Senior Security Engineer, Detection & Response",Cybersecurity,Maybe,"California, Colorado, Washington","Bellevue, WA; Denver, CO; Menlo Park, CA",2026-11-25 17:02,https://boards.greenhouse.io/robinhood/jobs/8202863?t=gh_src=&gh_jid=8202863,False
 Robinhood,Senior Physical Security Operations Manager,Cybersecurity,Maybe,"California, New York","Menlo Park, CA; New York, NY",2026-12-02 12:20,https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652,False
+Robinhood,"Software Engineer, AI Security",Cybersecurity,Maybe,"California, Washington","Bellevue, WA; Menlo Park, CA",2026-12-09 14:27,https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185,False
 Robinhood,"Staff Software Engineer, AI Security",Cybersecurity,Maybe,"California, Washington","Bellevue, WA; Menlo Park, CA",2026-10-30 11:11,https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383,False
 Robinhood,"Staff Software Engineer, Security Platform",Cybersecurity,Maybe,"California, Washington","Bellevue, WA; Menlo Park, CA",2026-10-30 11:04,https://boards.greenhouse.io/robinhood/jobs/8167546?t=gh_src=&gh_jid=8167546,False
 Robinhood,Offensive Security Engineer,Cybersecurity,Maybe,Washington,"Bellevue, WA",2026-11-02 17:08,https://boards.greenhouse.io/robinhood/jobs/7460167?t=gh_src=&gh_jid=7460167,False
@@ -224,8 +220,9 @@ Tanium,Security Engineer,Cybersecurity,Maybe,Remote (US),"Remote, US",2026-12-02
 Tanium,Senior Security Engineer,Cybersecurity,Maybe,Remote (US),"Remote, US",2026-12-02 19:22,https://job-boards.greenhouse.io/tanium/jobs/8250452,False
 Tanium,Threat Hunter,Cybersecurity,Maybe,Virginia,"Reston, VA (Hybrid)",2026-12-08 17:17,https://job-boards.greenhouse.io/tanium/jobs/8447860,False
 Tenable,AI Information Security Engineer,Cybersecurity,Maybe,Maryland,US - Headquarters - Maryland - Columbia,2026-12-04 12:30,https://job-boards.greenhouse.io/tenableinc/jobs/5468272008,False
-Tenable,Information Security Engineer,Cybersecurity,Maybe,Maryland,US - Headquarters - Maryland - Columbia,2026-12-04 12:30,https://job-boards.greenhouse.io/tenableinc/jobs/5454389008,False
 Tenable,Information Security Engineer,Cybersecurity,Maybe,Maryland,US - Headquarters - Maryland - Columbia,2026-12-04 12:30,https://job-boards.greenhouse.io/tenableinc/jobs/5474498008,False
+Tenable,Information Security Engineer,Cybersecurity,Maybe,Maryland,US - Headquarters - Maryland - Columbia,2026-12-04 12:30,https://job-boards.greenhouse.io/tenableinc/jobs/5454389008,False
+Tenable,Senior Security Engineer (PreSales) - DoD / IC,Cybersecurity,Maybe,Maryland,US - Headquarters - Maryland - Columbia,2026-12-09 16:48,https://job-boards.greenhouse.io/tenableinc/jobs/5507195008,False
 Tenable,"Director, Global Government Affairs (SLED) - Cybersecurity",Cybersecurity,Maybe,Remote (US),"US - Remote - DC, US - Remote - Virginia , US - Headquarters - Maryland - Columbia",2026-10-29 16:57,https://job-boards.greenhouse.io/tenableinc/jobs/5467527008,False
 Tenable,Security Engineer (Pre-Sales) DFW Area,Cybersecurity,Maybe,Remote (US),US - Remote - Texas - DFW Area,2026-11-20 14:09,https://job-boards.greenhouse.io/tenableinc/jobs/5491081008,False
 Trace3,GTM Forecasting & Pipeline Governance Manager,Cybersecurity,Maybe,California,"Irvine, CA, United States",2026-12-03 14:26,https://job-boards.greenhouse.io/trace3/jobs/8360648?gh_jid=8360648,False
@@ -238,6 +235,7 @@ Trace3,Architect | GRC/AI Governance (Remote),Cybersecurity,Maybe,Texas,"Dallas,
 Trace3,Senior Solutions Architect | Vulnerability/Exposure Management (Remote),Cybersecurity,Maybe,Texas,"Dallas, TX",2026-12-03 14:26,https://job-boards.greenhouse.io/trace3/jobs/8318943?gh_jid=8318943,False
 Twilio,"Principal Engineer, Cloud Security",Cybersecurity,Maybe,Remote (US),Remote - US,2026-12-09 14:23,https://job-boards.greenhouse.io/twilio/jobs/8405813,False
 Twilio,"Senior Engineer, Security Automation",Cybersecurity,Maybe,Remote (US),Remote - US,2026-12-09 08:27,https://job-boards.greenhouse.io/twilio/jobs/8405805,False
+Twilio,"Senior Security Engineer, Incident Response",Cybersecurity,Maybe,Remote (US),Remote - US,2026-12-09 13:08,https://job-boards.greenhouse.io/twilio/jobs/8065040,False
 UltraViolet Cyber,Cybersecurity Architect,Cybersecurity,Maybe,California,"Los Angeles, CA",2026-11-30 20:44,https://jobs.lever.co/uvcyber/24ebbe5e-b397-4c3d-bf0a-07de8679b61e,False
 UltraViolet Cyber,IAM Security Engineer,Cybersecurity,Maybe,California,"Los Angeles, CA",2026-11-30 21:52,https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa,False
 UltraViolet Cyber,Account Executive | Cybersecurity Services (Southeast Territory),Cybersecurity,Maybe,North Carolina,North Carolina,2026-10-26 17:00,https://jobs.lever.co/uvcyber/f65b7921-2189-4cf4-8dc3-1d65cee96b07,False
@@ -247,8 +245,8 @@ UltraViolet Cyber,AWS Cloud Security Engineer (Top Secret),Cybersecurity,Maybe,V
 UltraViolet Cyber,Senior Information Systems Security Officer (TS/SCI),Cybersecurity,Maybe,Washington,"Washington, DC",2026-11-20 15:31,https://jobs.lever.co/uvcyber/92f541a2-4a28-44a3-b0a3-219ff1552b1f,False
 Veracode,AI Security Engineer,Cybersecurity,Maybe,Remote (US),"Burlington, MA OR US Remote",2026-12-08 15:28,https://www.veracode.com/career/job?gh_jid=8963033002,False
 Verkada,Embedded Linux Security Engineer,Cybersecurity,Maybe,California,"San Mateo, CA United States",2026-12-09 22:06,https://job-boards.greenhouse.io/verkada/jobs/4129347007,False
-Verkada,GRC Engineer,Cybersecurity,Maybe,California,"San Mateo, CA United States",2026-12-09 22:06,https://job-boards.greenhouse.io/verkada/jobs/5234231007,False
 Verkada,GRC Engineer,Cybersecurity,Maybe,California,"San Mateo, CA United States",2026-12-09 22:06,https://job-boards.greenhouse.io/verkada/jobs/5316547007,False
+Verkada,GRC Engineer,Cybersecurity,Maybe,California,"San Mateo, CA United States",2026-12-09 22:06,https://job-boards.greenhouse.io/verkada/jobs/5234231007,False
 Verkada,"Lead Product Manager, Perimeter & Intrusion Security",Cybersecurity,Maybe,California,"San Mateo, CA United States",2026-12-09 22:06,https://job-boards.greenhouse.io/verkada/jobs/5205130007,False
 Verkada,"Lead Product Manager, Security Trailers",Cybersecurity,Maybe,California,"San Mateo, CA United States",2026-12-09 22:06,https://job-boards.greenhouse.io/verkada/jobs/5255988007,False
 Verkada,"Physical Security Operations, Senior Manager",Cybersecurity,Maybe,California,"San Mateo, CA United States",2026-12-09 22:06,https://job-boards.greenhouse.io/verkada/jobs/5292895007,False
@@ -264,6 +262,7 @@ Verkada,Customer Success Manager – Federal Executive Protection and Residentia
 Wiz,"Global Leader, Customer Engineering, Google Cloud Security",Cybersecurity,Maybe,New York,New York City,2026-12-03 07:11,https://www.wiz.io/careers/job/4730516006/:title?gh_jid=4730516006,False
 Wiz,Threat Detection Researcher (Windows/Linux/MacOS),Cybersecurity,Maybe,New York,New York City,2026-11-20 08:45,https://www.wiz.io/careers/job/4693950006/:title?gh_jid=4693950006,False
 Wiz,"Security Engineer, Product & Production Infrastructure",Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-04 12:40,https://www.wiz.io/careers/job/4711762006/:title?gh_jid=4711762006,False
+Wiz,Technical Escalation & Incident Response Engineer,Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-09 09:16,https://www.wiz.io/careers/job/4717894006/:title?gh_jid=4717894006,False
 Zscaler,"Architect, Software Development  (Layer 7 Security & Proxy)",Cybersecurity,Maybe,California,"Santa Clara, California, USA",2026-11-30 15:55,https://job-boards.greenhouse.io/zscaler/jobs/5239093007,False
 Zscaler,Principal Security & Privacy Compliance Architect,Cybersecurity,Maybe,California,"Santa Clara, California, USA",2026-11-30 15:55,https://job-boards.greenhouse.io/zscaler/jobs/5292785007,False
 Zscaler,Principal Software Development Engineer (Layer 7 Security & Proxy),Cybersecurity,Maybe,California,"Santa Clara, California, USA",2026-11-30 15:55,https://job-boards.greenhouse.io/zscaler/jobs/5279376007,False
@@ -292,8 +291,8 @@ Zscaler,"Senior Security Automation Engineer, AI & Business Processes",Cybersecu
 Zscaler,Principal AI Security Specialist - Federal,Cybersecurity,Maybe,"Remote (US), Virginia","McLean, Virginia, USA; Remote - D.C., USA",2026-11-30 15:55,https://job-boards.greenhouse.io/zscaler/jobs/5174765007,False
 Zscaler,Federal SOC Leader,Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-11-30 15:55,https://job-boards.greenhouse.io/zscaler/jobs/5202105007,False
 Zscaler,"Sr. Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-03 12:58,https://job-boards.greenhouse.io/zscaler/jobs/5200385007,False
-Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-03 12:59,https://job-boards.greenhouse.io/zscaler/jobs/5128580007,False
 Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-03 12:59,https://job-boards.greenhouse.io/zscaler/jobs/5252248007,False
+Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-03 12:59,https://job-boards.greenhouse.io/zscaler/jobs/5128580007,False
 Zscaler,"Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-03 12:59,https://job-boards.greenhouse.io/zscaler/jobs/5200278007,False
 Cloudflare,IT Operations Specialist I,IT / On-Ramp,Yes,Indiana,In-Office,2026-12-04 14:24,https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074,False
 Expel,IT Support Specialist,IT / On-Ramp,Yes,Virginia,"Herndon, VA",2026-10-07 17:12,https://expel.com/about/career-listing/8875646002?gh_jid=8875646002,False
