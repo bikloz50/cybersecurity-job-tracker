@@ -1,13 +1,13 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-12 08:36 ET — 332 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-12 11:34 ET — 332 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
-| Coinbase | Security Engineer Intern | Cybersecurity | Yes | New York | Hybrid - New York, NY | 2026-11-25 16:43 | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
+| Coinbase | Security Engineer Intern | Cybersecurity | Yes | New York | Hybrid - New York, NY | 2026-12-12 04:46 | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
 | Huntress | Security Operations Analyst - West Coast/Mountain Shift | Cybersecurity | Yes | Remote (US) | Remote US | 2026-12-04 14:53 | [Apply](https://job-boards.greenhouse.io/huntress/jobs/7743188003) |
 | Palantir | Information Security Engineer, Internship | Cybersecurity | Yes | New York | New York, NY | 2022-08-03 19:25 | [Apply](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb) |
 | Tanium | Cloud Security Intern | Cybersecurity | Yes | North Carolina | Durham, NC (Hybrid) | 2026-12-09 10:16 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176398) |
@@ -48,7 +48,7 @@ _Last updated 2026-12-12 08:36 ET — 332 roles from 88 company boards · 0 new 
 | Coinbase | Staff Blockchain Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-10 18:07 | [Apply](https://www.coinbase.com/careers/positions/8448640?gh_jid=8448640) |
 | Coinbase | Staff Software Engineer, Security Platform | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-03 12:18 | [Apply](https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811) |
 | Coinbase | Threat Intelligence Platform Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-10-30 11:06 | [Apply](https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619) |
-| Coinbase | Product Security Engineer, Offensive Security | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-12-01 12:17 | [Apply](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654) |
+| Coinbase | Product Security Engineer, Offensive Security | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-12-12 04:46 | [Apply](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654) |
 | Cyware | Cybersecurity Sales Engineer (REMOTE) | Cybersecurity | Maybe | Washington, Washington DC | Washington D.C. | 2026-12-07 16:19 | [Apply](https://boards.greenhouse.io/cyware/jobs/5993966003?gh_jid=5993966003) |
 | Databricks | Principal Security Field Engineer | Cybersecurity | Maybe | California | Remote - California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002) |
 | Databricks | Senior Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7274908002) |
@@ -107,7 +107,6 @@ _Last updated 2026-12-12 08:36 ET — 332 roles from 88 company boards · 0 new 
 | Fastly | Senior Security Engineer - Vulnerability Management | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-12-09 12:53 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8412456) |
 | Fastly | Staff Security Engineer - Application Security | Cybersecurity | Maybe | California, Colorado, New York | Denver, CO; New York City, NY; San Francisco, CA | 2026-12-09 12:53 | [Apply](https://www.fastly.com/about/jobs/apply?gh_jid=8412485) |
 | GuidePoint Security | Network Security Engineer | Cybersecurity | Maybe | Maryland, Virginia, Washington DC | DC, MD, VA | 2026-08-11 13:51 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6020492004?gh_jid=6020492004) |
-| GuidePoint Security | AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-29 11:42 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6030474004?gh_jid=6030474004) |
 | GuidePoint Security | AI Security Engineer - North Central region (Remote in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-23 12:38 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6216717004?gh_jid=6216717004) |
 | GuidePoint Security | Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:44 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6094965004?gh_jid=6094965004) |
 | GuidePoint Security | Application Security Engineer - North Central region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 17:05 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6220720004?gh_jid=6220720004) |
@@ -124,6 +123,7 @@ _Last updated 2026-12-12 08:36 ET — 332 roles from 88 company boards · 0 new 
 | GuidePoint Security | Security Architect - Active Directory (Remote in the US) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-10 09:59 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6220013004?gh_jid=6220013004) |
 | GuidePoint Security | Security Architect - Network and Data Security (Presales) - Northeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:30 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6141904004?gh_jid=6141904004) |
 | GuidePoint Security | Security Automation Engineer (SOAR) - Mid-Atlantic region (Remote) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:47 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6017633004?gh_jid=6017633004) |
+| GuidePoint Security | Senior AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-12 06:29 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6030474004?gh_jid=6030474004) |
 | GuidePoint Security | Senior Application Security Consultant, Strategic Services- Remote (Anywhere in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-08-06 13:13 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6099423004?gh_jid=6099423004) |
 | GuidePoint Security | Senior Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-07 19:31 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6282593004?gh_jid=6282593004) |
 | GuidePoint Security | Senior Cloud Security Automation & AI Engineer- Remote (Anywhere in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-09-24 17:01 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6205784004?gh_jid=6205784004) |
@@ -224,8 +224,8 @@ _Last updated 2026-12-12 08:36 ET — 332 roles from 88 company boards · 0 new 
 | Tanium | Senior Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote, US | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8250452) |
 | Tanium | Threat Hunter | Cybersecurity | Maybe | Virginia | Reston, VA (Hybrid) | 2026-12-08 17:17 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8447860) |
 | Tenable | AI Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5468272008) |
-| Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5454389008) |
 | Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5474498008) |
+| Tenable | Information Security Engineer | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-04 12:30 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5454389008) |
 | Tenable | Security Engineer (PreSales) | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-11 09:02 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5504997008) |
 | Tenable | Senior Security Engineer (PreSales) - DoD / IC | Cybersecurity | Maybe | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-09 16:48 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5507195008) |
 | Tenable | Director, Global Government Affairs (SLED) - Cybersecurity | Cybersecurity | Maybe | Remote (US) | US - Remote - DC, US - Remote - Virginia , US - Headquarters - Maryland - Columbia | 2026-10-29 16:57 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5467527008) |
@@ -252,8 +252,8 @@ _Last updated 2026-12-12 08:36 ET — 332 roles from 88 company boards · 0 new 
 | UltraViolet Cyber | Security (SOC) Analyst, Secret Clearance Required | Cybersecurity | Maybe | Virginia | Herndon, VA | 2026-12-11 16:05 | [Apply](https://jobs.lever.co/uvcyber/38ea730b-20a2-4a59-bd6a-159a221f22fc) |
 | Veracode | AI Security Engineer | Cybersecurity | Maybe | Remote (US) | Burlington, MA OR US Remote | 2026-12-08 15:28 | [Apply](https://www.veracode.com/career/job?gh_jid=8963033002) |
 | Verkada | Embedded Linux Security Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4129347007) |
-| Verkada | GRC Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5316547007) |
 | Verkada | GRC Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5234231007) |
+| Verkada | GRC Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5316547007) |
 | Verkada | Lead Product Manager, Perimeter & Intrusion Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5205130007) |
 | Verkada | Lead Product Manager, Security Trailers | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5255988007) |
 | Verkada | Physical Security Operations, Senior Manager | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5292895007) |
