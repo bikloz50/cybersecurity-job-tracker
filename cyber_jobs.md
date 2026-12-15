@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-15 13:11 ET — 330 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-15 15:50 ET — 329 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -89,9 +89,9 @@ _Last updated 2026-12-15 13:11 ET — 330 roles from 88 company boards · 0 new 
 | Datadog | Senior Security Engineer, Security Incident Response Team (SIRT) | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-14 13:57 | [Apply](https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-11 15:18 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-11 15:18 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-11 15:18 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-11 15:18 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-11 15:18 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-11 15:18 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
 | Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
@@ -212,7 +212,6 @@ _Last updated 2026-12-15 13:11 ET — 330 roles from 88 company boards · 0 new 
 | Samsara | Staff Application Security Engineer | Cybersecurity | Maybe | Washington DC | Remote - DC | 2026-12-02 10:47 | [Apply](https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139) |
 | Stripe | Security Engineer, Bridge | Cybersecurity | Maybe | New York | SF, New York, Seattle | 2026-11-19 12:12 | [Apply](https://stripe.com/jobs/search?gh_jid=7776179) |
 | Stripe | Offensive Security Engineer | Cybersecurity | Maybe | Remote (US) | US - Remote | 2026-11-19 12:12 | [Apply](https://stripe.com/jobs/search?gh_jid=8233889) |
-| Stripe | Program Manager, Security Business Enablement | Cybersecurity | Maybe | Remote (US) | US - remote | 2026-12-14 15:15 | [Apply](https://stripe.com/jobs/search?gh_jid=8400818) |
 | Stripe | Software Engineer, Vulnerability Management | Cybersecurity | Maybe | Remote (US) | US - Remote | 2026-11-19 12:12 | [Apply](https://stripe.com/jobs/search?gh_jid=8089353) |
 | Stripe | Staff Offensive Security Engineer, Proactive threat | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-11-23 11:45 | [Apply](https://stripe.com/jobs/search?gh_jid=8399913) |
 | Tanium | Staff IT Security Engineer | Cybersecurity | Maybe | California, North Carolina, Texas, Washington | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8407483) |
@@ -248,10 +247,10 @@ _Last updated 2026-12-15 13:11 ET — 330 roles from 88 company boards · 0 new 
 | UltraViolet Cyber | Senior SOC Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-08 19:31 | [Apply](https://jobs.lever.co/uvcyber/3e7ef730-ee74-43e2-9170-76de31c042b9) |
 | UltraViolet Cyber | AWS Cloud Security Engineer (Top Secret) | Cybersecurity | Maybe | Virginia | Springfield, VA | 2026-06-11 17:03 | [Apply](https://jobs.lever.co/uvcyber/f36312c5-6c6a-43fc-a6ee-720aca413a78) |
 | UltraViolet Cyber | Security (SOC) Analyst, Secret Clearance Required | Cybersecurity | Maybe | Virginia | Herndon, VA | 2026-12-11 16:05 | [Apply](https://jobs.lever.co/uvcyber/38ea730b-20a2-4a59-bd6a-159a221f22fc) |
-| Veracode | AI Security Engineer | Cybersecurity | Maybe | Remote (US) | Burlington, MA OR US Remote | 2026-12-14 10:36 | [Apply](https://www.veracode.com/career/job?gh_jid=8963033002) |
+| Veracode | AI Security Engineer | Cybersecurity | Maybe | Remote (US) | Burlington, MA OR US Remote | 2026-12-15 09:37 | [Apply](https://www.veracode.com/career/job?gh_jid=8963033002) |
 | Verkada | Embedded Linux Security Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4129347007) |
-| Verkada | GRC Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5316547007) |
 | Verkada | GRC Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5234231007) |
+| Verkada | GRC Engineer | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5316547007) |
 | Verkada | Lead Product Manager, Perimeter & Intrusion Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5205130007) |
 | Verkada | Lead Product Manager, Security Trailers | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5255988007) |
 | Verkada | Physical Security Operations, Senior Manager | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5292895007) |
