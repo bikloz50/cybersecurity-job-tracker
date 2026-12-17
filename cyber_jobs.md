@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-16 23:20 ET — 326 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-17 01:57 ET — 325 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -87,8 +87,8 @@ _Last updated 2026-12-16 23:20 ET — 326 roles from 88 company boards · 0 new 
 | Datadog | Manager I, Engineering - Zero Trust Networking | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419) |
 | Datadog | Senior Manager, Product Design - Security | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102) |
 | Datadog | Senior Security Engineer, Security Incident Response Team (SIRT) | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523) |
-| Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
+| Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-16 11:02 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
@@ -164,7 +164,6 @@ _Last updated 2026-12-16 23:20 ET — 326 roles from 88 company boards · 0 new 
 | Okta | Staff Technical Program Manager, Security | Cybersecurity | Maybe | California | San Francisco, CA, United States | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8431497) |
 | Okta | Senior Product Manager - Okta Identity Governance | Cybersecurity | Maybe | California, Illinois, New York, Washington | Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8213755) |
 | Okta | Staff Product Manager - Okta Identity Governance | Cybersecurity | Maybe | California, Illinois, New York, Washington | Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8248427) |
-| Okta | Staff Software Engineer - Okta Identity Governance | Cybersecurity | Maybe | New York, Washington, Washington DC | Bellevue, WA, United States; New York, New York, United States; Washington D.C. | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8396676) |
 | Okta | Staff Software Engineer, Security | Cybersecurity | Maybe | Washington | Bellevue, Washington | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8267556) |
 | Okta | Corporate Counsel, U.S. Federal,  Defense and National Security Compliance | Cybersecurity | Maybe | Washington, Washington DC | Washington D.C. | 2026-12-16 12:48 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8088417) |
 | Palantir | Information Systems Security Engineer | Cybersecurity | Maybe | California | Palo Alto, CA | 2026-11-18 15:26 | [Apply](https://jobs.lever.co/palantir/e8bfc01c-620c-4b6a-b3f8-cd275228db06) |
@@ -317,8 +316,8 @@ _Last updated 2026-12-16 23:20 ET — 326 roles from 88 company boards · 0 new 
 | Palantir | Support Engineer | IT / On-Ramp | Maybe | New York | New York, NY | 2026-05-19 18:25 | [Apply](https://jobs.lever.co/palantir/838bce97-415d-4cdc-95ea-904005feb131) |
 | Palantir | Support Engineer | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2026-12-08 16:45 | [Apply](https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634) |
 | Palantir | Support Specialist | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2022-09-06 22:07 | [Apply](https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a) |
-| Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-03 19:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961305002) |
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-15 18:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8981367002) |
+| Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-03 19:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961305002) |
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-10 19:55 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961303002) |
 | Stripe | Credit Operations Analyst | IT / On-Ramp | Maybe | Georgia, Illinois | Chicago, IL; Atlanta, GA; Toronto, Canada | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8354560) |
 | Stripe | Product Support Specialist | IT / On-Ramp | Maybe | New York | Chicago, New York | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8148497) |
@@ -328,5 +327,5 @@ _Last updated 2026-12-16 23:20 ET — 326 roles from 88 company boards · 0 new 
 | Verkada | Technical Support Engineering Intern - Spring 2027 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5056164007) |
 | Verkada | Technical Support Engineering Manager | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5144834007) |
 | Verkada | Technical Support Engineer - University Graduate 2026 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4715534007) |
-| Verkada | Technical Support Engineer - University Graduate 2027 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5121488007) |
+| Verkada | Technical Support Engineer - University Graduate 2027 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-16 19:54 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5121488007) |
 | Wiz | Solutions Support Engineer - US East | IT / On-Ramp | Maybe | Remote (US) | Remote - USA | 2026-12-04 18:21 | [Apply](https://www.wiz.io/careers/job/4721575006/:title?gh_jid=4721575006) |
