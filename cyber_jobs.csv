@@ -1,6 +1,5 @@
 company,title,category,entry_level,states,location,updated,url,is_new
-Affirm,Security Risk Management Lead (Security Risk & Compliance),Cybersecurity,Maybe,Remote (US),Remote US,2026-12-18 11:26,https://job-boards.greenhouse.io/affirm/jobs/8227076003,True
-GuidePoint Security,Senior Cloud Security Architect- AWS- Remote (Anywhere in the U.S.),Cybersecurity,Maybe,Remote (US),Remote,2026-12-18 09:25,https://boards.greenhouse.io/guidepointsecurity/jobs/6299537004?gh_jid=6299537004,True
+Okta,Staff Product Manager - Infrastructure (Security Initiatives and Growth Bets),Cybersecurity,Maybe,"Illinois, New York, Washington, Washington DC","Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C.",2026-12-18 15:13,https://www.okta.com/company/careers/job-listing/?gh_jid=8501519,True
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,California,"San Francisco, California, United States",2026-12-01 11:18,https://www.brex.com/careers/8957625002?gh_jid=8957625002,False
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,New York,"New York, New York, United States",2026-12-01 11:18,https://www.brex.com/careers/8957623002?gh_jid=8957623002,False
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,Washington,"Seattle, Washington, United States",2026-12-01 11:18,https://www.brex.com/careers/8957626002?gh_jid=8957626002,False
@@ -16,6 +15,7 @@ GuidePoint Security,Threat Emulation Engineer - Blue/Purple Team,Cybersecurity,Y
 Rubrik,Software Engineer - Product Platform Security,Cybersecurity,Yes (desc),California,"Palo Alto, CA",2026-12-14 11:24,https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737,False
 Adyen,"Systems Specialist, Physical Safety and Security",Cybersecurity,Maybe,New York,New York,2026-12-17 07:42,https://job-boards.greenhouse.io/adyen/jobs/8263972,False
 Affirm,Security Risk Management Lead,Cybersecurity,Maybe,Remote (US),Remote US,2026-12-18 08:45,https://job-boards.greenhouse.io/affirm/jobs/7718808003,False
+Affirm,Security Risk Management Lead (Security Risk & Compliance),Cybersecurity,Maybe,Remote (US),Remote US,2026-12-18 11:26,https://job-boards.greenhouse.io/affirm/jobs/8227076003,False
 Affirm,"Security Risk Management Operations Lead, Third Party Program",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-18 08:44,https://job-boards.greenhouse.io/affirm/jobs/8209365003,False
 Affirm,"Senior Manager, Security Incident Response",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-01 14:26,https://job-boards.greenhouse.io/affirm/jobs/8045376003,False
 Affirm,"Staff Security Engineer, Enterprise AI",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-01 14:26,https://job-boards.greenhouse.io/affirm/jobs/7994553003,False
@@ -80,8 +80,8 @@ Datadog,"Manager, Corporate Security",Cybersecurity,Maybe,New York,"New York, Ne
 Datadog,"Manager I, Engineering - Anomaly Detection",Cybersecurity,Maybe,New York,"New York, New York, USA",2026-12-17 11:22,https://careers.datadoghq.com/detail/8259839/?gh_jid=8259839,False
 Datadog,"Manager I, Engineering - Zero Trust Networking",Cybersecurity,Maybe,New York,"New York, New York, USA",2026-12-17 11:22,https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419,False
 Datadog,"Senior Security Engineer, Security Incident Response Team (SIRT)",Cybersecurity,Maybe,New York,"New York, New York, USA",2026-12-17 11:22,https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523,False
-Datadog,Enterprise Security Sales Specialist,Cybersecurity,Maybe,Remote (US),"California, USA, Remote",2026-12-17 11:22,https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245,False
 Datadog,Enterprise Security Sales Specialist,Cybersecurity,Maybe,Remote (US),"District of Columbia, USA, Remote; North Carolina, USA, Remote",2026-12-17 11:22,https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132,False
+Datadog,Enterprise Security Sales Specialist,Cybersecurity,Maybe,Remote (US),"California, USA, Remote",2026-12-17 11:22,https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245,False
 Datadog,Senior Security Sales Engineer,Cybersecurity,Maybe,Remote (US),"Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote",2026-12-17 11:22,https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240,False
 Datadog,Senior Security Sales Engineer,Cybersecurity,Maybe,Remote (US),"California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",2026-12-17 11:22,https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243,False
 Datadog,Senior Security Sales Engineer,Cybersecurity,Maybe,Remote (US),"Illinois, USA, Remote; Texas, USA, Remote",2026-12-17 11:22,https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877,False
@@ -122,8 +122,8 @@ GuidePoint Security,Security Automation Engineer (SOAR) - Mid-Atlantic region (R
 GuidePoint Security,"Senior AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",Cybersecurity,Maybe,Remote (US),Remote,2026-12-12 06:29,https://boards.greenhouse.io/guidepointsecurity/jobs/6030474004?gh_jid=6030474004,False
 GuidePoint Security,"Senior Application Security Consultant, Strategic Services- Remote (Anywhere in the U.S.)",Cybersecurity,Maybe,Remote (US),Remote,2026-08-06 13:13,https://boards.greenhouse.io/guidepointsecurity/jobs/6099423004?gh_jid=6099423004,False
 GuidePoint Security,"Senior Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC)",Cybersecurity,Maybe,Remote (US),Remote,2026-12-07 19:31,https://boards.greenhouse.io/guidepointsecurity/jobs/6282593004?gh_jid=6282593004,False
+GuidePoint Security,Senior Cloud Security Architect- AWS- Remote (Anywhere in the U.S.),Cybersecurity,Maybe,Remote (US),Remote,2026-12-18 09:25,https://boards.greenhouse.io/guidepointsecurity/jobs/6299537004?gh_jid=6299537004,False
 GuidePoint Security,Senior Cloud Security Automation & AI Engineer- Remote (Anywhere in the U.S.),Cybersecurity,Maybe,Remote (US),Remote,2026-09-24 17:01,https://boards.greenhouse.io/guidepointsecurity/jobs/6205784004?gh_jid=6205784004,False
-GuidePoint Security,Senior Microsoft Security Entra Engineer- Remote (Anywhere in the U.S.),Cybersecurity,Maybe,Remote (US),Remote,2026-11-19 14:30,https://boards.greenhouse.io/guidepointsecurity/jobs/6266577004?gh_jid=6266577004,False
 GuidePoint Security,Senior Network Security Architect - Mid-Atlantic region,Cybersecurity,Maybe,Remote (US),Remote,2026-12-11 20:55,https://boards.greenhouse.io/guidepointsecurity/jobs/5997813004?gh_jid=5997813004,False
 GuidePoint Security,Senior Security Advisor - IAM (Remote in the US),Cybersecurity,Maybe,Remote (US),Remote,2026-10-12 10:12,https://boards.greenhouse.io/guidepointsecurity/jobs/6099503004?gh_jid=6099503004,False
 GuidePoint Security,Senior Security Advisor - Identity Transformation (Remote in the US),Cybersecurity,Maybe,Remote (US),Remote,2026-12-11 08:15,https://boards.greenhouse.io/guidepointsecurity/jobs/6266135004?gh_jid=6266135004,False
@@ -224,7 +224,7 @@ Trace3,Sr. Architect | Offensive Security/ AI Testing/ Cloud Testing (Remote),Cy
 Trace3,Architect | GRC/AI Governance (Remote),Cybersecurity,Maybe,Texas,"Dallas, TX, United States",2026-12-03 14:26,https://job-boards.greenhouse.io/trace3/jobs/8353764?gh_jid=8353764,False
 Trace3,Regional Principal Security Solutions Architect | Wiz/PAN/CrowdStrike (Remote),Cybersecurity,Maybe,Texas,"Houston, TX",2026-12-11 14:41,https://job-boards.greenhouse.io/trace3/jobs/8160798?gh_jid=8160798,False
 Trace3,Senior Solutions Architect | Vulnerability/Exposure Management (Remote),Cybersecurity,Maybe,Texas,"Dallas, TX",2026-12-03 14:26,https://job-boards.greenhouse.io/trace3/jobs/8318943?gh_jid=8318943,False
-Trace3,Sr. Solutions Architect | Security (Remote),Cybersecurity,Maybe,Texas,"Houston, TX",2026-12-11 13:24,https://job-boards.greenhouse.io/trace3/jobs/8477217?gh_jid=8477217,False
+Trace3,Sr. Solutions Architect | Security (Remote),Cybersecurity,Maybe,Texas,"Houston, TX",2026-12-18 13:24,https://job-boards.greenhouse.io/trace3/jobs/8477217?gh_jid=8477217,False
 Twilio,"Principal Engineer, Cloud Security",Cybersecurity,Maybe,Remote (US),Remote - US,2026-12-09 14:23,https://job-boards.greenhouse.io/twilio/jobs/8405813,False
 Twilio,"Senior Engineer, Security Automation",Cybersecurity,Maybe,Remote (US),Remote - US,2026-12-10 13:32,https://job-boards.greenhouse.io/twilio/jobs/8405805,False
 Twilio,"Senior Security Engineer, Incident Response",Cybersecurity,Maybe,Remote (US),Remote - US,2026-12-09 13:08,https://job-boards.greenhouse.io/twilio/jobs/8065040,False
@@ -286,8 +286,8 @@ Zscaler,Sr. Staff Threat Hunter,Cybersecurity,Maybe,Remote (US),"Remote - Califo
 Zscaler,Principal AI Security Specialist - Federal,Cybersecurity,Maybe,"Remote (US), Virginia","McLean, Virginia, USA; Remote - D.C., USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5174765007,False
 Zscaler,Federal SOC Leader,Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5202105007,False
 Zscaler,"Sr. Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5200385007,False
-Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5252248007,False
 Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5128580007,False
+Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5252248007,False
 Zscaler,"Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5200278007,False
 Chime,IT Support Technician,IT / On-Ramp,Yes,New York,"New York, NY, USA",2026-12-17 19:24,https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002,False
 Expel,IT Support Specialist,IT / On-Ramp,Yes,Virginia,"Herndon, VA",2026-10-07 17:12,https://expel.com/about/career-listing/8875646002?gh_jid=8875646002,False
@@ -312,8 +312,8 @@ Palantir,Support Engineer,IT / On-Ramp,Maybe,New York,"New York, NY",2026-05-19 
 Palantir,Support Engineer,IT / On-Ramp,Maybe,Washington,"Washington, D.C.",2026-12-08 16:45,https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634,False
 Palantir,Support Specialist,IT / On-Ramp,Maybe,Washington,"Washington, D.C.",2022-09-06 22:07,https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a,False
 Ping Identity,Senior Technical Support Engineer,IT / On-Ramp,Maybe,Remote (US),USA - Remote ,2026-12-03 19:16,https://job-boards.greenhouse.io/pingidentity/jobs/8961305002,False
-Ping Identity,Senior Technical Support Engineer,IT / On-Ramp,Maybe,Remote (US),USA - Remote ,2026-12-15 18:16,https://job-boards.greenhouse.io/pingidentity/jobs/8981367002,False
 Ping Identity,Senior Technical Support Engineer,IT / On-Ramp,Maybe,Remote (US),USA - Remote ,2026-12-10 19:55,https://job-boards.greenhouse.io/pingidentity/jobs/8961303002,False
+Ping Identity,Senior Technical Support Engineer,IT / On-Ramp,Maybe,Remote (US),USA - Remote ,2026-12-15 18:16,https://job-boards.greenhouse.io/pingidentity/jobs/8981367002,False
 Stripe,Credit Operations Analyst,IT / On-Ramp,Maybe,"Georgia, Illinois","Chicago, IL; Atlanta, GA; Toronto, Canada",2026-12-15 17:31,https://stripe.com/jobs/search?gh_jid=8354560,False
 Stripe,Product Support Specialist,IT / On-Ramp,Maybe,New York,"Chicago, New York",2026-12-15 17:31,https://stripe.com/jobs/search?gh_jid=8148497,False
 Trace3,System Administrator II,IT / On-Ramp,Maybe,Colorado,"Colorado Springs, CO",2026-12-04 18:25,https://job-boards.greenhouse.io/trace3/jobs/8155504?gh_jid=8155504,False
