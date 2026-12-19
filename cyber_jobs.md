@@ -1,10 +1,11 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-18 20:57 ET — 324 roles from 88 company boards · 1 new since last run_
+_Last updated 2026-12-19 00:57 ET — 326 roles from 88 company boards · 2 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| Okta | Staff Product Manager - Infrastructure (Security Initiatives and Growth Bets) 🆕 | Cybersecurity | Maybe | Illinois, New York, Washington, Washington DC | Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C. | 2026-12-18 15:13 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8501519) |
+| Robinhood | Support Engineer 🆕 | IT / On-Ramp | Maybe | Colorado | Denver, CO | 2026-12-18 17:46 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950) |
+| Twilio | Technical Support Engineer 3 🆕 | IT / On-Ramp | Maybe | Remote (US) | Remote - US | 2026-12-18 16:21 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -87,9 +88,9 @@ _Last updated 2026-12-18 20:57 ET — 324 roles from 88 company boards · 1 new 
 | Datadog | Senior Security Engineer, Security Incident Response Team (SIRT) | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
 | Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
@@ -164,6 +165,7 @@ _Last updated 2026-12-18 20:57 ET — 324 roles from 88 company boards · 1 new 
 | Okta | Staff Software Engineer - Okta Identity Governance | Cybersecurity | Maybe | California | San Francisco, CA, United States | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8373834) |
 | Okta | Senior Product Manager - Okta Identity Governance | Cybersecurity | Maybe | California, Illinois, New York, Washington | Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8213755) |
 | Okta | Staff Product Manager - Okta Identity Governance | Cybersecurity | Maybe | California, Illinois, New York, Washington | Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8248427) |
+| Okta | Staff Product Manager - Infrastructure (Security Initiatives and Growth Bets) | Cybersecurity | Maybe | Illinois, New York, Washington, Washington DC | Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C. | 2026-12-18 15:13 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8501519) |
 | Okta | Staff Software Engineer, Security | Cybersecurity | Maybe | Washington | Bellevue, Washington | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8267556) |
 | Okta | Corporate Counsel, U.S. Federal,  Defense and National Security Compliance | Cybersecurity | Maybe | Washington, Washington DC | Washington D.C. | 2026-12-16 12:48 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8088417) |
 | Okta | Staff Federal Security Compliance Analyst - Classified Programs (TS/SCI) | Cybersecurity | Maybe | Washington, Washington DC | Washington, District of Columbia, United States | 2026-12-17 12:22 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8190028) |
@@ -257,7 +259,7 @@ _Last updated 2026-12-18 20:57 ET — 324 roles from 88 company boards · 1 new 
 | Verkada | Staff+ Software Engineer, Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5226046007) |
 | Verkada | Customer Success Manager – Federal Executive Protection and Residential Security | Cybersecurity | Maybe | Washington | Washington, D.C. United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5317243007) |
 | Wiz | Global Director, Security Outcome Architects (SOA) | Cybersecurity | Maybe | New York | New York City | 2026-12-11 08:11 | [Apply](https://www.wiz.io/careers/job/4735492006/:title?gh_jid=4735492006) |
-| Wiz | Global Leader, Customer Engineering, Google Cloud Security | Cybersecurity | Maybe | New York | New York City | 2026-12-03 07:11 | [Apply](https://www.wiz.io/careers/job/4730516006/:title?gh_jid=4730516006) |
+| Wiz | Global Leader, Customer Engineering, Google Cloud Security | Cybersecurity | Maybe | New York | New York City | 2026-12-18 16:45 | [Apply](https://www.wiz.io/careers/job/4730516006/:title?gh_jid=4730516006) |
 | Wiz | Technical Escalation & Incident Response Engineer | Cybersecurity | Maybe | New York | New York City | 2026-12-13 06:03 | [Apply](https://www.wiz.io/careers/job/4717894006/:title?gh_jid=4717894006) |
 | Wiz | Threat Detection Researcher (Windows/Linux/MacOS) | Cybersecurity | Maybe | New York | New York City | 2026-11-20 08:45 | [Apply](https://www.wiz.io/careers/job/4693950006/:title?gh_jid=4693950006) |
 | Wiz | Security Engineer, Product & Production Infrastructure | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-04 12:40 | [Apply](https://www.wiz.io/careers/job/4711762006/:title?gh_jid=4711762006) |
@@ -291,8 +293,8 @@ _Last updated 2026-12-18 20:57 ET — 324 roles from 88 company boards · 1 new 
 | Zscaler | Principal AI Security Specialist - Federal | Cybersecurity | Maybe | Remote (US), Virginia | McLean, Virginia, USA; Remote - D.C., USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5174765007) |
 | Zscaler | Federal SOC Leader | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5202105007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200385007) |
-| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
+| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Zscaler | Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200278007) |
 | Chime | IT Support Technician | IT / On-Ramp | Yes | New York | New York, NY, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
