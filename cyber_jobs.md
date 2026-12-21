@@ -1,11 +1,9 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-21 21:37 ET — 328 roles from 88 company boards · 2 new since last run_
+_Last updated 2026-12-21 23:28 ET — 328 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| UltraViolet Cyber | Incident Response Analyst 🆕 | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-21 16:02 | [Apply](https://jobs.lever.co/uvcyber/28644067-8768-4c0e-a61b-44c52b7c626e) |
-| UltraViolet Cyber | Senior Incident Response Analyst 🆕 | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-21 16:12 | [Apply](https://jobs.lever.co/uvcyber/37d956af-e86b-4381-a446-3d80ba0429cc) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -88,9 +86,9 @@ _Last updated 2026-12-21 21:37 ET — 328 roles from 88 company boards · 2 new 
 | Datadog | Senior Security Engineer, Security Incident Response Team (SIRT) | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
 | Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
@@ -238,7 +236,9 @@ _Last updated 2026-12-21 21:37 ET — 328 roles from 88 company boards · 2 new 
 | UltraViolet Cyber | Cybersecurity Architect | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 20:44 | [Apply](https://jobs.lever.co/uvcyber/24ebbe5e-b397-4c3d-bf0a-07de8679b61e) |
 | UltraViolet Cyber | IAM Security Engineer | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 21:52 | [Apply](https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa) |
 | UltraViolet Cyber | Account Executive | Cybersecurity Services (Southeast Territory) | Cybersecurity | Maybe | North Carolina | North Carolina | 2026-10-26 17:00 | [Apply](https://jobs.lever.co/uvcyber/f65b7921-2189-4cf4-8dc3-1d65cee96b07) |
+| UltraViolet Cyber | Incident Response Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-21 16:02 | [Apply](https://jobs.lever.co/uvcyber/28644067-8768-4c0e-a61b-44c52b7c626e) |
 | UltraViolet Cyber | Senior Account Executive | Cybersecurity Services | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-29 21:52 | [Apply](https://jobs.lever.co/uvcyber/b5129f2d-8fd7-4c74-b903-53e6ea8bbdcf) |
+| UltraViolet Cyber | Senior Incident Response Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-21 16:12 | [Apply](https://jobs.lever.co/uvcyber/37d956af-e86b-4381-a446-3d80ba0429cc) |
 | UltraViolet Cyber | Senior SOC Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-08 19:31 | [Apply](https://jobs.lever.co/uvcyber/3e7ef730-ee74-43e2-9170-76de31c042b9) |
 | UltraViolet Cyber | AWS Cloud Governance & Compliance Advisor (Top Secret) | Cybersecurity | Maybe | Virginia | Springfield, VA | 2026-12-15 22:57 | [Apply](https://jobs.lever.co/uvcyber/49ac2dab-8e1f-451d-8325-f49be78b48c6) |
 | UltraViolet Cyber | AWS Cloud Security Engineer (Top Secret) | Cybersecurity | Maybe | Virginia | Springfield, VA | 2026-06-11 17:03 | [Apply](https://jobs.lever.co/uvcyber/f36312c5-6c6a-43fc-a6ee-720aca413a78) |
@@ -274,7 +274,7 @@ _Last updated 2026-12-21 21:37 ET — 328 roles from 88 company boards · 2 new 
 | Zscaler | Staff DevOps Engineer - Platform Engineering (AI Security) | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5298629007) |
 | Zscaler | Manager, MDR & Threat Hunting | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA; USA - Update Location | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5249895007) |
 | Zscaler | Principal Threat Researcher | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5243486007) |
-| Zscaler | Staff Threat Researcher | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA; USA - Update Location | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5243488007) |
+| Zscaler | Staff Threat Researcher | Cybersecurity | Maybe | California, Remote (US), Washington | Bellevue, Washington, USA; Remote - USA; Santa Clara, California, USA; USA - Update Location | 2026-12-21 18:27 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5243488007) |
 | Zscaler | Principal Software Development Engineer, AI Security (C++/Rust/Go) | Cybersecurity | Maybe | California, Washington | Bellevue, Washington, USA; Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5291926007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Colorado | Denver, Colorado, USA | 2026-12-15 11:36 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327396007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Colorado | Denver, Colorado, USA | 2026-12-15 11:41 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327400007) |
