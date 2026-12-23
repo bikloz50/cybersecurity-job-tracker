@@ -1,5 +1,4 @@
 company,title,category,entry_level,states,location,updated,url,is_new
-GuidePoint Security,"IT Support Specialist- Chicago, IL",IT / On-Ramp,Yes,Remote (US),Remote,2026-12-23 11:46,https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004,True
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,California,"San Francisco, California, United States",2026-12-01 11:18,https://www.brex.com/careers/8957625002?gh_jid=8957625002,False
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,New York,"New York, New York, United States",2026-12-01 11:18,https://www.brex.com/careers/8957623002?gh_jid=8957623002,False
 Brex,Credit Policy & Governance Associate,Cybersecurity,Yes,Washington,"Seattle, Washington, United States",2026-12-01 11:18,https://www.brex.com/careers/8957626002?gh_jid=8957626002,False
@@ -14,7 +13,6 @@ GuidePoint Security,Strategic Security Advisor (New York Metro) - Northeast regi
 GuidePoint Security,Threat Emulation Engineer - Blue/Purple Team,Cybersecurity,Yes (desc),Virginia,"Chantilly, VA",2026-09-15 15:15,https://boards.greenhouse.io/guidepointsecurity/jobs/6193381004?gh_jid=6193381004,False
 Rubrik,Software Engineer - Product Platform Security,Cybersecurity,Yes (desc),California,"Palo Alto, CA",2026-12-14 11:24,https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737,False
 Adyen,"Systems Specialist, Physical Safety and Security",Cybersecurity,Maybe,New York,New York,2026-12-23 09:55,https://job-boards.greenhouse.io/adyen/jobs/8263972,False
-Affirm,Security Risk Management Lead,Cybersecurity,Maybe,Remote (US),Remote US,2026-12-18 08:45,https://job-boards.greenhouse.io/affirm/jobs/7718808003,False
 Affirm,Security Risk Management Lead (Security Risk & Compliance),Cybersecurity,Maybe,Remote (US),Remote US,2026-12-18 11:26,https://job-boards.greenhouse.io/affirm/jobs/8227076003,False
 Affirm,"Security Risk Management Operations Lead, Third Party Program",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-18 08:44,https://job-boards.greenhouse.io/affirm/jobs/8209365003,False
 Affirm,"Senior Manager, Security Incident Response",Cybersecurity,Maybe,Remote (US),Remote US,2026-12-01 14:26,https://job-boards.greenhouse.io/affirm/jobs/8045376003,False
@@ -125,7 +123,6 @@ GuidePoint Security,Senior Cloud Security Automation & AI Engineer- Remote (Anyw
 GuidePoint Security,Senior Network Security Architect - Mid-Atlantic region,Cybersecurity,Maybe,Remote (US),Remote,2026-12-11 20:55,https://boards.greenhouse.io/guidepointsecurity/jobs/5997813004?gh_jid=5997813004,False
 GuidePoint Security,Senior Security Advisor - IAM (Remote in the US),Cybersecurity,Maybe,Remote (US),Remote,2026-10-12 10:12,https://boards.greenhouse.io/guidepointsecurity/jobs/6099503004?gh_jid=6099503004,False
 GuidePoint Security,Senior Security Advisor - Identity Transformation (Remote in the US),Cybersecurity,Maybe,Remote (US),Remote,2026-12-11 08:15,https://boards.greenhouse.io/guidepointsecurity/jobs/6266135004?gh_jid=6266135004,False
-GuidePoint Security,Senior Security Architect - Northeast region,Cybersecurity,Maybe,Remote (US),Remote,2026-10-14 16:33,https://boards.greenhouse.io/guidepointsecurity/jobs/6143482004?gh_jid=6143482004,False
 GuidePoint Security,"Senior Security Consultant, NHI (Non-Human Identity)",Cybersecurity,Maybe,Remote (US),Remote,2026-10-13 13:23,https://boards.greenhouse.io/guidepointsecurity/jobs/6222620004?gh_jid=6222620004,False
 GuidePoint Security,Senior Security Engineer - Active Directory (Remote in the US),Cybersecurity,Maybe,Remote (US),Remote,2026-11-19 16:37,https://boards.greenhouse.io/guidepointsecurity/jobs/6266797004?gh_jid=6266797004,False
 GuidePoint Security,"Senior Security Engineer, AM/CIAM (Remote in the US)",Cybersecurity,Maybe,Remote (US),Remote,2026-12-02 14:43,https://boards.greenhouse.io/guidepointsecurity/jobs/6150698004?gh_jid=6150698004,False
@@ -267,7 +264,6 @@ Zscaler,Staff Threat Researcher,Cybersecurity,Maybe,"California, Remote (US), Wa
 Zscaler,"Principal Software Development Engineer, AI Security (C++/Rust/Go)",Cybersecurity,Maybe,"California, Washington","Bellevue, Washington, USA; Santa Clara, California, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5291926007,False
 Zscaler,"Sr. Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Colorado,"Denver, Colorado, USA",2026-12-15 11:36,https://job-boards.greenhouse.io/zscaler/jobs/5327396007,False
 Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Colorado,"Denver, Colorado, USA",2026-12-15 11:41,https://job-boards.greenhouse.io/zscaler/jobs/5327400007,False
-Zscaler,"Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Colorado,"Denver, Colorado, USA",2026-12-15 13:29,https://job-boards.greenhouse.io/zscaler/jobs/5327644007,False
 Zscaler,Insider Risk Security Engineer,Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5208421007,False
 Zscaler,Principal AI Security Specialist - East,Cybersecurity,Maybe,Remote (US),"Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Pennsylvania, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5174759007,False
 Zscaler,Principal Product Specialist-Web Security / SSE / Zero Trust,Cybersecurity,Maybe,Remote (US),Remote - USA,2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5229003007,False
@@ -285,9 +281,9 @@ Zscaler,Federal SOC Leader,Cybersecurity,Maybe,Virginia,"Crystal City, Virginia,
 Zscaler,"Sr. Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5200385007,False
 Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5128580007,False
 Zscaler,"Sr. Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5252248007,False
-Zscaler,"Staff Site Reliability Engineer-Federal, Security Clearance",Cybersecurity,Maybe,Virginia,"Crystal City, Virginia, USA",2026-12-14 16:21,https://job-boards.greenhouse.io/zscaler/jobs/5200278007,False
 Chime,IT Support Technician,IT / On-Ramp,Yes,New York,"New York, NY, USA",2026-12-17 19:24,https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002,False
 Expel,IT Support Specialist,IT / On-Ramp,Yes,Virginia,"Herndon, VA",2026-10-07 17:12,https://expel.com/about/career-listing/8875646002?gh_jid=8875646002,False
+GuidePoint Security,"IT Support Specialist- Chicago, IL",IT / On-Ramp,Yes,Remote (US),Remote,2026-12-23 11:46,https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004,False
 Stripe,IT Support Engineer,IT / On-Ramp,Yes,New York,New York,2026-12-15 17:31,https://stripe.com/jobs/search?gh_jid=8265151,False
 Tenable,IT Support Engineer (Hybrid - Columbia MD),IT / On-Ramp,Yes,Maryland,US - Headquarters - Maryland - Columbia,2026-12-21 15:13,https://job-boards.greenhouse.io/tenableinc/jobs/5480632008,False
 Affirm,Client Success Support Specialist II,IT / On-Ramp,Maybe,Remote (US),Remote US,2026-12-11 11:53,https://job-boards.greenhouse.io/affirm/jobs/8219403003,False

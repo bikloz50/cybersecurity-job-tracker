@@ -1,10 +1,9 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-23 19:31 ET — 323 roles from 88 company boards · 1 new since last run_
+_Last updated 2026-12-23 21:50 ET — 319 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| GuidePoint Security | IT Support Specialist- Chicago, IL 🆕 | IT / On-Ramp | Yes | Remote (US) | Remote | 2026-12-23 11:46 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -19,7 +18,6 @@ _Last updated 2026-12-23 19:31 ET — 323 roles from 88 company boards · 1 new 
 | GuidePoint Security | Threat Emulation Engineer - Blue/Purple Team | Cybersecurity | Yes (desc) | Virginia | Chantilly, VA | 2026-09-15 15:15 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6193381004?gh_jid=6193381004) |
 | Rubrik | Software Engineer - Product Platform Security | Cybersecurity | Yes (desc) | California | Palo Alto, CA | 2026-12-14 11:24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737) |
 | Adyen | Systems Specialist, Physical Safety and Security | Cybersecurity | Maybe | New York | New York | 2026-12-23 09:55 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8263972) |
-| Affirm | Security Risk Management Lead | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-18 08:45 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/7718808003) |
 | Affirm | Security Risk Management Lead (Security Risk & Compliance) | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-18 11:26 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8227076003) |
 | Affirm | Security Risk Management Operations Lead, Third Party Program | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-18 08:44 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8209365003) |
 | Affirm | Senior Manager, Security Incident Response | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-01 14:26 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8045376003) |
@@ -130,7 +128,6 @@ _Last updated 2026-12-23 19:31 ET — 323 roles from 88 company boards · 1 new 
 | GuidePoint Security | Senior Network Security Architect - Mid-Atlantic region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-11 20:55 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/5997813004?gh_jid=5997813004) |
 | GuidePoint Security | Senior Security Advisor - IAM (Remote in the US) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-12 10:12 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6099503004?gh_jid=6099503004) |
 | GuidePoint Security | Senior Security Advisor - Identity Transformation (Remote in the US) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-11 08:15 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6266135004?gh_jid=6266135004) |
-| GuidePoint Security | Senior Security Architect - Northeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:33 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6143482004?gh_jid=6143482004) |
 | GuidePoint Security | Senior Security Consultant, NHI (Non-Human Identity) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-13 13:23 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6222620004?gh_jid=6222620004) |
 | GuidePoint Security | Senior Security Engineer - Active Directory (Remote in the US) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-19 16:37 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6266797004?gh_jid=6266797004) |
 | GuidePoint Security | Senior Security Engineer, AM/CIAM (Remote in the US) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-02 14:43 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6150698004?gh_jid=6150698004) |
@@ -272,7 +269,6 @@ _Last updated 2026-12-23 19:31 ET — 323 roles from 88 company boards · 1 new 
 | Zscaler | Principal Software Development Engineer, AI Security (C++/Rust/Go) | Cybersecurity | Maybe | California, Washington | Bellevue, Washington, USA; Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5291926007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Colorado | Denver, Colorado, USA | 2026-12-15 11:36 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327396007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Colorado | Denver, Colorado, USA | 2026-12-15 11:41 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327400007) |
-| Zscaler | Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Colorado | Denver, Colorado, USA | 2026-12-15 13:29 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327644007) |
 | Zscaler | Insider Risk Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5208421007) |
 | Zscaler | Principal AI Security Specialist - East | Cybersecurity | Maybe | Remote (US) | Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Pennsylvania, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5174759007) |
 | Zscaler | Principal Product Specialist-Web Security / SSE / Zero Trust | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5229003007) |
@@ -290,9 +286,9 @@ _Last updated 2026-12-23 19:31 ET — 323 roles from 88 company boards · 1 new 
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200385007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
-| Zscaler | Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200278007) |
 | Chime | IT Support Technician | IT / On-Ramp | Yes | New York | New York, NY, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
+| GuidePoint Security | IT Support Specialist- Chicago, IL | IT / On-Ramp | Yes | Remote (US) | Remote | 2026-12-23 11:46 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004) |
 | Stripe | IT Support Engineer | IT / On-Ramp | Yes | New York | New York | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8265151) |
 | Tenable | IT Support Engineer (Hybrid - Columbia MD) | IT / On-Ramp | Yes | Maryland | US - Headquarters - Maryland - Columbia | 2026-12-21 15:13 | [Apply](https://job-boards.greenhouse.io/tenableinc/jobs/5480632008) |
 | Affirm | Client Success Support Specialist II | IT / On-Ramp | Maybe | Remote (US) | Remote US | 2026-12-11 11:53 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8219403003) |
