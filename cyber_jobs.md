@@ -1,9 +1,10 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-24 02:01 ET — 318 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-24 19:28 ET — 319 roles from 88 company boards · 1 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
+| Chime | Senior Enterprise Security Engineer 🆕 | Cybersecurity | Maybe | California | San Francisco, CA, USA | 2026-12-23 21:23 | [Apply](https://boards.greenhouse.io/chime/jobs/8987748002?gh_jid=8987748002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -17,7 +18,7 @@ _Last updated 2026-12-24 02:01 ET — 318 roles from 88 company boards · 0 new 
 | GuidePoint Security | Strategic Security Advisor (New York Metro) - Northeast region | Cybersecurity | Yes (desc) | Remote (US) | Remote | 2026-10-14 16:35 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6020603004?gh_jid=6020603004) |
 | GuidePoint Security | Threat Emulation Engineer - Blue/Purple Team | Cybersecurity | Yes (desc) | Virginia | Chantilly, VA | 2026-09-15 15:15 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6193381004?gh_jid=6193381004) |
 | Rubrik | Software Engineer - Product Platform Security | Cybersecurity | Yes (desc) | California | Palo Alto, CA | 2026-12-14 11:24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737) |
-| Adyen | Systems Specialist, Physical Safety and Security | Cybersecurity | Maybe | New York | New York | 2026-12-23 09:55 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8263972) |
+| Adyen | Systems Specialist, Physical Safety and Security | Cybersecurity | Maybe | New York | New York | 2026-12-24 04:12 | [Apply](https://job-boards.greenhouse.io/adyen/jobs/8263972) |
 | Affirm | Security Risk Management Lead (Security Risk & Compliance) | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-18 11:26 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8227076003) |
 | Affirm | Security Risk Management Operations Lead, Third Party Program | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-18 08:44 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8209365003) |
 | Affirm | Senior Manager, Security Incident Response | Cybersecurity | Maybe | Remote (US) | Remote US | 2026-12-01 14:26 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8045376003) |
@@ -51,12 +52,12 @@ _Last updated 2026-12-24 02:01 ET — 318 roles from 88 company boards · 0 new 
 | Databricks | Principal Security Field Engineer | Cybersecurity | Maybe | California | Remote - California | 2026-12-22 19:18 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002) |
 | Databricks | Senior Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7274908002) |
 | Databricks | Sr. Product Manager, Data Governance | Cybersecurity | Maybe | California | San Francisco, California | 2026-12-22 19:00 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002) |
-| Databricks | Sr. Staff Security Software Engineer - Agentic Security Engineering | Cybersecurity | Maybe | California | Remote - California | 2026-12-22 19:18 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002) |
+| Databricks | Sr. Staff Security Software Engineer - Agentic Security Engineering | Cybersecurity | Maybe | California | Remote - California | 2026-12-24 12:52 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002) |
 | Databricks | Sr. Staff Software Engineer — Observability, Insights & Governance | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-22 18:59 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002) |
 | Databricks | Sr Staff Technical Program Manager- Security | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8818577002) |
 | Databricks | Staff Product Manager, Security | Cybersecurity | Maybe | California | San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002) |
 | Databricks | Staff Security Detection Engineer | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8184634002) |
-| Databricks | Staff Security Engineer, Enterprise Security | Cybersecurity | Maybe | California | Remote - California; United States | 2026-12-22 19:37 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002) |
+| Databricks | Staff Security Engineer, Enterprise Security | Cybersecurity | Maybe | California | Remote - California; United States | 2026-12-24 12:52 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002) |
 | Databricks | Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7994770002) |
 | Databricks | Staff Software Engineer - Threat and Abuse Defense | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002) |
 | Databricks | Staff Technical Program Manager- Security | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8864290002) |
@@ -84,9 +85,9 @@ _Last updated 2026-12-24 02:01 ET — 318 roles from 88 company boards · 0 new 
 | Datadog | Senior Security Engineer, Security Incident Response Team (SIRT) | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
 | Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
@@ -284,8 +285,8 @@ _Last updated 2026-12-24 02:01 ET — 318 roles from 88 company boards · 0 new 
 | Zscaler | Principal AI Security Specialist - Federal | Cybersecurity | Maybe | Remote (US), Virginia | McLean, Virginia, USA; Remote - D.C., USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5174765007) |
 | Zscaler | Federal SOC Leader | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5202105007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200385007) |
-| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
+| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Chime | IT Support Technician | IT / On-Ramp | Yes | New York | New York, NY, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
 | GuidePoint Security | IT Support Specialist- Chicago, IL | IT / On-Ramp | Yes | Remote (US) | Remote | 2026-12-23 11:46 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004) |
