@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-24 21:51 ET — 319 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-25 01:58 ET — 319 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
