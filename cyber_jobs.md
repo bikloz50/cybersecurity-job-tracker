@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-25 19:15 ET — 319 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-25 21:51 ET — 319 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -86,8 +86,8 @@ _Last updated 2026-12-25 19:15 ET — 319 roles from 88 company boards · 0 new 
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
 | Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
@@ -285,8 +285,8 @@ _Last updated 2026-12-25 19:15 ET — 319 roles from 88 company boards · 0 new 
 | Zscaler | Principal AI Security Specialist - Federal | Cybersecurity | Maybe | Remote (US), Virginia | McLean, Virginia, USA; Remote - D.C., USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5174765007) |
 | Zscaler | Federal SOC Leader | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5202105007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200385007) |
-| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
+| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Chime | IT Support Technician | IT / On-Ramp | Yes | New York | New York, NY, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
 | GuidePoint Security | IT Support Specialist- Chicago, IL | IT / On-Ramp | Yes | Remote (US) | Remote | 2026-12-23 11:46 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004) |
@@ -309,8 +309,8 @@ _Last updated 2026-12-25 19:15 ET — 319 roles from 88 company boards · 0 new 
 | Palantir | Support Engineer | IT / On-Ramp | Maybe | New York | New York, NY | 2026-05-19 18:25 | [Apply](https://jobs.lever.co/palantir/838bce97-415d-4cdc-95ea-904005feb131) |
 | Palantir | Support Engineer | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2026-12-08 16:45 | [Apply](https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634) |
 | Palantir | Support Specialist | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2022-09-06 22:07 | [Apply](https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a) |
-| Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-10 19:55 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961303002) |
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-03 19:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961305002) |
+| Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-10 19:55 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961303002) |
 | Robinhood | Support Engineer | IT / On-Ramp | Maybe | Colorado | Denver, CO | 2026-12-19 03:46 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950) |
 | Stripe | Credit Operations Analyst | IT / On-Ramp | Maybe | Georgia, Illinois | Chicago, IL; Atlanta, GA; Toronto, Canada | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8354560) |
 | Stripe | Product Support Specialist | IT / On-Ramp | Maybe | New York | Chicago, New York | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8148497) |
