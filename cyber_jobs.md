@@ -1,9 +1,10 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-29 04:03 ET — 316 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-29 20:41 ET — 312 roles from 88 company boards · 1 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
+| Robinhood | Support Engineer 🆕 | IT / On-Ramp | Maybe | California | Menlo Park, CA | 2026-12-29 13:17 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | California | San Francisco, California, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | New York | New York, New York, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
 | Brex | Credit Policy & Governance Associate | Cybersecurity | Yes | Washington | Seattle, Washington, United States | 2026-12-01 11:18 | [Apply](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
@@ -28,9 +29,9 @@ _Last updated 2026-12-29 04:03 ET — 316 roles from 88 company boards · 0 new 
 | Brex | Senior GRC Engineer | Cybersecurity | Maybe | New York | New York, New York, United States | 2026-12-02 15:51 | [Apply](https://www.brex.com/careers/8943620002?gh_jid=8943620002) |
 | Brex | GRC Engineer II | Cybersecurity | Maybe | Washington | Seattle, Washington, United States | 2026-12-09 19:29 | [Apply](https://www.brex.com/careers/8980161002?gh_jid=8980161002) |
 | Brex | Senior GRC Engineer | Cybersecurity | Maybe | Washington | Seattle, Washington, United States | 2026-12-02 15:51 | [Apply](https://www.brex.com/careers/8943780002?gh_jid=8943780002) |
-| Chime | Senior Enterprise Security Engineer | Cybersecurity | Maybe | California | San Francisco, CA, USA | 2026-12-23 21:23 | [Apply](https://boards.greenhouse.io/chime/jobs/8987748002?gh_jid=8987748002) |
 | Chime | Manager, Product Security | Cybersecurity | Maybe | California, Illinois, New York | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8526680002?gh_jid=8526680002) |
 | Chime | Senior Application Security Engineer | Cybersecurity | Maybe | California, Illinois, New York | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8575541002?gh_jid=8575541002) |
+| Chime | Senior Enterprise Security Engineer | Cybersecurity | Maybe | California, Illinois, New York | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 2026-12-29 15:18 | [Apply](https://boards.greenhouse.io/chime/jobs/8987748002?gh_jid=8987748002) |
 | Chime | Senior Infrastructure Security Engineer | Cybersecurity | Maybe | California, Illinois, New York | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8950917002?gh_jid=8950917002) |
 | Cloudflare | Principal/Senior Product Manager - Threat Intel | Cybersecurity | Maybe | Indiana | Hybrid; In-Office | 2026-12-04 14:24 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8243552?gh_jid=8243552) |
 | Cloudflare | Response Engineer (Application & Network Security) | Cybersecurity | Maybe | Indiana | In-Office | 2026-12-04 14:24 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8037628?gh_jid=8037628) |
@@ -82,12 +83,11 @@ _Last updated 2026-12-29 04:03 ET — 316 roles from 88 company boards · 0 new 
 | Datadog | Manager, Corporate Security | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8400860/?gh_jid=8400860) |
 | Datadog | Manager I, Engineering - Anomaly Detection | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8259839/?gh_jid=8259839) |
 | Datadog | Manager I, Engineering - Zero Trust Networking | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419) |
-| Datadog | Senior Security Engineer, Security Incident Response Team (SIRT) | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
 | Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
@@ -120,7 +120,6 @@ _Last updated 2026-12-29 04:03 ET — 316 roles from 88 company boards · 0 new 
 | GuidePoint Security | SecOps Security Architect - North Central region (Remote in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 17:08 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6193107004?gh_jid=6193107004) |
 | GuidePoint Security | Security Architect - Active Directory (Remote in the US) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-10 09:59 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6220013004?gh_jid=6220013004) |
 | GuidePoint Security | Security Architect - DevSecOps and Exposure Management Presales - Northeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-18 07:51 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6296992004?gh_jid=6296992004) |
-| GuidePoint Security | Security Architect - Network and Data Security (Presales) - Northeast region | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:30 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6141904004?gh_jid=6141904004) |
 | GuidePoint Security | Security Automation Engineer (SOAR) - Mid-Atlantic region (Remote) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-14 16:47 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6017633004?gh_jid=6017633004) |
 | GuidePoint Security | Senior AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-12 06:29 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6030474004?gh_jid=6030474004) |
 | GuidePoint Security | Senior Application Security Consultant, Strategic Services- Remote (Anywhere in the U.S.) | Cybersecurity | Maybe | Remote (US) | Remote | 2026-08-06 13:13 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6099423004?gh_jid=6099423004) |
@@ -198,9 +197,8 @@ _Last updated 2026-12-29 04:03 ET — 316 roles from 88 company boards · 0 new 
 | Rubrik | Manager, CyberSecurity Risk Management | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-28 11:58 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306164?gh_jid=8306164) |
 | Rubrik | Senior Manager,Information Security | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-28 11:58 | [Apply](https://www.rubrik.com/company/careers/departments/job.8241565?gh_jid=8241565) |
 | Rubrik | Staff Platform Product Manager, Platform & Cloud Security | Cybersecurity | Maybe | Remote (US) | US - Remote | 2026-12-14 11:24 | [Apply](https://www.rubrik.com/company/careers/departments/job.7423902?gh_jid=7423902) |
-| Samsara | Staff Application Security Engineer | Cybersecurity | Maybe | Florida, Georgia, Pennsylvania | Atlanta, Georgia, United States; Remote - FL; Remote - PA | 2026-12-16 12:21 | [Apply](https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183) |
-| Samsara | Staff Application Security Engineer | Cybersecurity | Maybe | Washington DC | Remote - DC | 2026-12-16 12:21 | [Apply](https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139) |
-| Stripe | Staff Offensive Security Engineer, Proactive threat | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8399913) |
+| Samsara | Staff Application Security Engineer | Cybersecurity | Maybe | Florida, Georgia, Pennsylvania | Atlanta, Georgia, United States; Remote - FL; Remote - PA | 2026-12-29 10:01 | [Apply](https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183) |
+| Samsara | Staff Application Security Engineer | Cybersecurity | Maybe | Washington DC | Remote - DC | 2026-12-29 10:01 | [Apply](https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139) |
 | Tanium | Staff IT Security Engineer | Cybersecurity | Maybe | California, North Carolina, Texas, Washington | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8407483) |
 | Tanium | Software Engineer II, AI Security | Cybersecurity | Maybe | North Carolina | Durham, NC (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8359784) |
 | Tanium | Senior Software Engineer, AI Security | Cybersecurity | Maybe | North Carolina, Texas, Washington | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8357200) |
@@ -229,9 +227,7 @@ _Last updated 2026-12-29 04:03 ET — 316 roles from 88 company boards · 0 new 
 | UltraViolet Cyber | Cybersecurity Architect | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 20:44 | [Apply](https://jobs.lever.co/uvcyber/24ebbe5e-b397-4c3d-bf0a-07de8679b61e) |
 | UltraViolet Cyber | IAM Security Engineer | Cybersecurity | Maybe | California | Los Angeles, CA | 2026-11-30 21:52 | [Apply](https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa) |
 | UltraViolet Cyber | Account Executive | Cybersecurity Services (Southeast Territory) | Cybersecurity | Maybe | North Carolina | North Carolina | 2026-10-26 17:00 | [Apply](https://jobs.lever.co/uvcyber/f65b7921-2189-4cf4-8dc3-1d65cee96b07) |
-| UltraViolet Cyber | Incident Response Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-21 16:02 | [Apply](https://jobs.lever.co/uvcyber/28644067-8768-4c0e-a61b-44c52b7c626e) |
 | UltraViolet Cyber | Senior Account Executive | Cybersecurity Services | Cybersecurity | Maybe | Remote (US) | Remote | 2026-10-29 21:52 | [Apply](https://jobs.lever.co/uvcyber/b5129f2d-8fd7-4c74-b903-53e6ea8bbdcf) |
-| UltraViolet Cyber | Senior Incident Response Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-21 16:12 | [Apply](https://jobs.lever.co/uvcyber/37d956af-e86b-4381-a446-3d80ba0429cc) |
 | UltraViolet Cyber | Senior SOC Analyst | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-08 19:31 | [Apply](https://jobs.lever.co/uvcyber/3e7ef730-ee74-43e2-9170-76de31c042b9) |
 | UltraViolet Cyber | AWS Cloud Governance & Compliance Advisor (Top Secret) | Cybersecurity | Maybe | Virginia | Springfield, VA | 2026-12-15 22:57 | [Apply](https://jobs.lever.co/uvcyber/49ac2dab-8e1f-451d-8325-f49be78b48c6) |
 | UltraViolet Cyber | AWS Cloud Security Engineer (Top Secret) | Cybersecurity | Maybe | Virginia | Springfield, VA | 2026-06-11 17:03 | [Apply](https://jobs.lever.co/uvcyber/f36312c5-6c6a-43fc-a6ee-720aca413a78) |
@@ -312,11 +308,11 @@ _Last updated 2026-12-29 04:03 ET — 316 roles from 88 company boards · 0 new 
 | Stripe | Credit Operations Analyst | IT / On-Ramp | Maybe | Georgia, Illinois | Chicago, IL; Atlanta, GA; Toronto, Canada | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8354560) |
 | Stripe | Product Support Specialist | IT / On-Ramp | Maybe | New York | Chicago, New York | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8148497) |
 | Trace3 | System Administrator II | IT / On-Ramp | Maybe | Colorado | Colorado Springs, CO | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8155504?gh_jid=8155504) |
-| Trace3 | Help Desk Technician II | IT / On-Ramp | Maybe | Maryland | Linthicum Heights, MD | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8509266?gh_jid=8509266) |
+| Trace3 | Help Desk Technician II | IT / On-Ramp | Maybe | Maryland | Linthicum Heights, MD | 2026-12-29 14:07 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8509266?gh_jid=8509266) |
 | Twilio | Technical Support Engineer 3 | IT / On-Ramp | Maybe | Remote (US) | Remote - US | 2026-12-18 16:21 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 | Verkada | Senior Technical Support Engineer | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4997665007) |
 | Verkada | Technical Support Engineer | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5063200007) |
 | Verkada | Technical Support Engineering Intern - Spring 2027 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5056164007) |
 | Verkada | Technical Support Engineering Manager | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5144834007) |
 | Verkada | Technical Support Engineer - University Graduate 2026 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4715534007) |
-| Verkada | Technical Support Engineer - University Graduate 2027 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-21 13:59 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5121488007) |
+| Verkada | Technical Support Engineer - University Graduate 2027 | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-29 14:52 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5121488007) |
