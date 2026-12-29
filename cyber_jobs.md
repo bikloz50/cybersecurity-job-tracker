@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-28 23:18 ET — 318 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-29 00:52 ET — 316 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -157,7 +157,6 @@ _Last updated 2026-12-28 23:18 ET — 318 roles from 88 company boards · 0 new 
 | Okta | Principal Security Software Engineer, AI | Cybersecurity | Maybe | California | San Francisco, CA, United States | 2026-12-22 14:32 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8469071) |
 | Okta | Security Software Architect, AI | Cybersecurity | Maybe | California | San Francisco, CA, United States | 2026-12-22 14:45 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8469066) |
 | Okta | Senior Product Manager - Okta Identity Governance | Cybersecurity | Maybe | California | San Francisco, CA, United States | 2026-12-21 14:20 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8213755) |
-| Okta | Staff Software Engineer - Okta Identity Governance | Cybersecurity | Maybe | California | San Francisco, CA, United States | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8373834) |
 | Okta | Staff Product Manager - Infrastructure (Security Initiatives and Growth Bets) | Cybersecurity | Maybe | Illinois, New York, Washington, Washington DC | Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C. | 2026-12-18 15:13 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8501519) |
 | Okta | Staff Product Manager - Okta Identity Governance | Cybersecurity | Maybe | Washington | Bellevue, WA, United States | 2026-12-22 12:05 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8248427) |
 | Okta | Staff Software Engineer, Security | Cybersecurity | Maybe | Washington | Bellevue, Washington | 2026-12-11 12:37 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8267556) |
@@ -201,7 +200,6 @@ _Last updated 2026-12-28 23:18 ET — 318 roles from 88 company boards · 0 new 
 | Rubrik | Staff Platform Product Manager, Platform & Cloud Security | Cybersecurity | Maybe | Remote (US) | US - Remote | 2026-12-14 11:24 | [Apply](https://www.rubrik.com/company/careers/departments/job.7423902?gh_jid=7423902) |
 | Samsara | Staff Application Security Engineer | Cybersecurity | Maybe | Florida, Georgia, Pennsylvania | Atlanta, Georgia, United States; Remote - FL; Remote - PA | 2026-12-16 12:21 | [Apply](https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183) |
 | Samsara | Staff Application Security Engineer | Cybersecurity | Maybe | Washington DC | Remote - DC | 2026-12-16 12:21 | [Apply](https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139) |
-| Stripe | Offensive Security Engineer | Cybersecurity | Maybe | Remote (US) | US - Remote | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8233889) |
 | Stripe | Staff Offensive Security Engineer, Proactive threat | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8399913) |
 | Tanium | Staff IT Security Engineer | Cybersecurity | Maybe | California, North Carolina, Texas, Washington | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8407483) |
 | Tanium | Software Engineer II, AI Security | Cybersecurity | Maybe | North Carolina | Durham, NC (Hybrid) | 2026-12-02 19:22 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8359784) |
