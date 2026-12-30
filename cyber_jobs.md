@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-30 02:19 ET — 315 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-30 20:09 ET — 313 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -47,7 +47,7 @@ _Last updated 2026-12-30 02:19 ET — 315 roles from 88 company boards · 0 new 
 | Coinbase | Staff Blockchain Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-10 18:07 | [Apply](https://www.coinbase.com/careers/positions/8448640?gh_jid=8448640) |
 | Coinbase | Staff Software Engineer, Security Platform | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-03 12:18 | [Apply](https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811) |
 | Coinbase | Threat Intelligence Platform Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-17 03:02 | [Apply](https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619) |
-| Coinbase | Product Security Engineer, Offensive Security | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-12-12 04:46 | [Apply](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654) |
+| Coinbase | Product Security Engineer, Offensive Security | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-12-30 14:16 | [Apply](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654) |
 | Cyware | Cybersecurity Sales Engineer (REMOTE) | Cybersecurity | Maybe | Washington, Washington DC | Washington DC, United States | 2026-12-21 10:02 | [Apply](https://boards.greenhouse.io/cyware/jobs/5993966003?gh_jid=5993966003) |
 | Databricks | Principal Security Field Engineer | Cybersecurity | Maybe | California | Remote - California | 2026-12-22 19:18 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002) |
 | Databricks | Senior Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7274908002) |
@@ -84,14 +84,14 @@ _Last updated 2026-12-30 02:19 ET — 315 roles from 88 company boards · 0 new 
 | Datadog | Manager I, Engineering - Zero Trust Networking | Cybersecurity | Maybe | New York | New York, New York, USA | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | District of Columbia, USA, Remote; North Carolina, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132) |
 | Datadog | Enterprise Security Sales Specialist | Cybersecurity | Maybe | Remote (US) | California, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245) |
+| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240) |
 | Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243) |
-| Datadog | Senior Security Sales Engineer | Cybersecurity | Maybe | Remote (US) | Illinois, USA, Remote; Texas, USA, Remote | 2026-12-17 11:22 | [Apply](https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877) |
-| Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-05 17:11 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
-| Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-11-19 10:00 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
+| Deepwatch | Lead SOC Analyst | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-12-29 22:39 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4712680005) |
+| Deepwatch | Security Analyst III (Afternoons) | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-12-29 22:39 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4736032005) |
 | Deepwatch | Senior Detection Engineer | Cybersecurity | Maybe | Florida, Oregon | Tampa, FL Hybrid or Remote | 2026-12-29 17:28 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4767275005) |
-| Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-11-30 16:20 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
-| Deepwatch | Principal Threat Hunter | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-14 12:23 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4762294005) |
+| Deepwatch | Principal Cyber Advisor | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-29 22:39 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4758157005) |
+| Deepwatch | Principal Threat Hunter | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-29 22:39 | [Apply](https://www.deepwatch.com/current-job-openings/?gh_jid=4762294005) |
 | Dropbox | Application Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote - US: Select locations | 2026-12-18 10:24 | [Apply](https://jobs.dropbox.com/listing/8328511?gh_jid=8328511) |
 | Dropbox | Security Engineer, Offensive Security | Cybersecurity | Maybe | Remote (US) | Remote - US: Select locations | 2026-12-18 10:24 | [Apply](https://jobs.dropbox.com/listing/8328568?gh_jid=8328568) |
 | Dropbox | Senior Client Platform Engineer, Endpoint Platform & Automation | Cybersecurity | Maybe | Remote (US) | Remote - US: Select locations | 2026-12-18 10:24 | [Apply](https://jobs.dropbox.com/listing/8356941?gh_jid=8356941) |
@@ -194,7 +194,7 @@ _Last updated 2026-12-30 02:19 ET — 315 roles from 88 company boards · 0 new 
 | Robinhood | Staff Software Engineer, AI Security | Cybersecurity | Maybe | California, Washington | Bellevue, WA; Menlo Park, CA | 2026-10-30 11:11 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383) |
 | Robinhood | Staff Software Engineer, Security Platform | Cybersecurity | Maybe | California, Washington | Bellevue, WA; Menlo Park, CA | 2026-10-30 11:04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8167546?t=gh_src=&gh_jid=8167546) |
 | Robinhood | Insider Threat Investigator | Cybersecurity | Maybe | Remote (US) | US, Remote | 2026-12-29 15:53 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521259?t=gh_src=&gh_jid=8521259) |
-| Robinhood | Senior Security Engineer, Insider Trust | Cybersecurity | Maybe | Remote (US) | US, Remote | 2026-12-29 16:13 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264) |
+| Robinhood | Senior Security Engineer, Insider Trust | Cybersecurity | Maybe | Remote (US) | US, Remote | 2026-12-30 11:35 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264) |
 | Rubrik | Manager, CyberSecurity Risk Management | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-28 11:58 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306164?gh_jid=8306164) |
 | Rubrik | Senior Manager,Information Security | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-28 11:58 | [Apply](https://www.rubrik.com/company/careers/departments/job.8241565?gh_jid=8241565) |
 | Rubrik | Staff Platform Product Manager, Platform & Cloud Security | Cybersecurity | Maybe | Remote (US) | US - Remote | 2026-12-14 11:24 | [Apply](https://www.rubrik.com/company/careers/departments/job.7423902?gh_jid=7423902) |
@@ -267,7 +267,6 @@ _Last updated 2026-12-30 02:19 ET — 315 roles from 88 company boards · 0 new 
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Colorado | Denver, Colorado, USA | 2026-12-15 11:41 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327400007) |
 | Zscaler | Insider Risk Security Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5208421007) |
 | Zscaler | Principal AI Security Specialist - East | Cybersecurity | Maybe | Remote (US) | Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Pennsylvania, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5174759007) |
-| Zscaler | Principal Product Specialist-Web Security / SSE / Zero Trust | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5229003007) |
 | Zscaler | Principal Specialist Sales Engineer, Data Security - Majors, East | Cybersecurity | Maybe | Remote (US) | Remote - D.C., USA; Remote - Maryland, USA; Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5196229007) |
 | Zscaler | Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-15 19:05 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327792007) |
 | Zscaler | Security-Compliance Program Manager | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5239089007) |
@@ -277,11 +276,10 @@ _Last updated 2026-12-30 02:19 ET — 315 roles from 88 company boards · 0 new 
 | Zscaler | Senior Security Automation Engineer, AI & Business Processes | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5319126007) |
 | Zscaler | Specialist Account Executive - AI Security | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-22 11:43 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5320738007) |
 | Zscaler | Sr. Staff Threat Hunter | Cybersecurity | Maybe | Remote (US) | Remote - California, USA; Remote - USA | 2026-12-17 19:34 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5310617007) |
-| Zscaler | Principal AI Security Specialist - Federal | Cybersecurity | Maybe | Remote (US), Virginia | McLean, Virginia, USA; Remote - D.C., USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5174765007) |
 | Zscaler | Federal SOC Leader | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5202105007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200385007) |
-| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
+| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Chime | IT Support Technician | IT / On-Ramp | Yes | New York | New York, NY, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
 | GuidePoint Security | IT Support Specialist- Chicago, IL | IT / On-Ramp | Yes | Remote (US) | Remote | 2026-12-23 11:46 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004) |
