@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-31 02:00 ET — 310 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-31 20:28 ET — 307 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -193,8 +193,8 @@ _Last updated 2026-12-31 02:00 ET — 310 roles from 88 company boards · 0 new 
 | Robinhood | Senior Physical Security Operations Manager | Cybersecurity | Maybe | California, New York | Menlo Park, CA; New York, NY | 2026-12-28 13:23 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652) |
 | Robinhood | Staff Software Engineer, AI Security | Cybersecurity | Maybe | California, Washington | Bellevue, WA; Menlo Park, CA | 2026-10-30 11:11 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383) |
 | Robinhood | Staff Software Engineer, Security Platform | Cybersecurity | Maybe | California, Washington | Bellevue, WA; Menlo Park, CA | 2026-10-30 11:04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8167546?t=gh_src=&gh_jid=8167546) |
-| Robinhood | Insider Threat Investigator | Cybersecurity | Maybe | Remote (US) | US, Remote | 2026-12-29 15:53 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521259?t=gh_src=&gh_jid=8521259) |
-| Robinhood | Senior Security Engineer, Insider Trust | Cybersecurity | Maybe | Remote (US) | US, Remote | 2026-12-30 11:35 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264) |
+| Robinhood | Insider Threat Investigator | Cybersecurity | Maybe | Remote (US) | US, Remote | 2026-12-31 03:04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521259?t=gh_src=&gh_jid=8521259) |
+| Robinhood | Senior Security Engineer, Insider Trust | Cybersecurity | Maybe | Remote (US) | US, Remote | 2026-12-31 03:04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264) |
 | Rubrik | Manager, CyberSecurity Risk Management | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-28 11:58 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306164?gh_jid=8306164) |
 | Rubrik | Senior Manager,Information Security | Cybersecurity | Maybe | Remote (US) | Remote | 2026-12-28 11:58 | [Apply](https://www.rubrik.com/company/careers/departments/job.8241565?gh_jid=8241565) |
 | Rubrik | Staff Platform Product Manager, Platform & Cloud Security | Cybersecurity | Maybe | Remote (US) | US - Remote | 2026-12-14 11:24 | [Apply](https://www.rubrik.com/company/careers/departments/job.7423902?gh_jid=7423902) |
@@ -218,9 +218,7 @@ _Last updated 2026-12-31 02:00 ET — 310 roles from 88 company boards · 0 new 
 | Trace3 | DevSecOps Engineer | Cybersecurity | Maybe | Colorado | Colorado Springs, CO | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8346702?gh_jid=8346702) |
 | Trace3 | Sr. Security Solutions Architect | IGA/PAM/NHI (Remote) | Cybersecurity | Maybe | Colorado | Denver, CO | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8211462?gh_jid=8211462) |
 | Trace3 | Sr. Architect | Offensive Security/ AI Testing/ Cloud Testing (Remote) | Cybersecurity | Maybe | Tennessee | Nashville, TN | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8353779?gh_jid=8353779) |
-| Trace3 | Architect | GRC/AI Governance (Remote) | Cybersecurity | Maybe | Texas | Dallas, TX, United States | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8353764?gh_jid=8353764) |
 | Trace3 | Regional Principal Security Solutions Architect | Wiz/PAN/CrowdStrike (Remote) | Cybersecurity | Maybe | Texas | Houston, TX | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8160798?gh_jid=8160798) |
-| Trace3 | Senior Solutions Architect | Vulnerability/Exposure Management (Remote) | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8318943?gh_jid=8318943) |
 | Trace3 | Sr. Solutions Architect | Security (Remote) | Cybersecurity | Maybe | Texas | Houston, TX | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8477217?gh_jid=8477217) |
 | Twilio | Principal Engineer, Cloud Security | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-12-09 14:23 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405813) |
 | Twilio | Senior Engineer, Security Automation | Cybersecurity | Maybe | Remote (US) | Remote - US | 2026-12-10 13:32 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405805) |
@@ -247,7 +245,7 @@ _Last updated 2026-12-31 02:00 ET — 310 roles from 88 company boards · 0 new 
 | Verkada | Staff+ Security Engineer, Product Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5167607007) |
 | Verkada | Staff Software Engineer - Detection and Response Platform | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5143766007) |
 | Verkada | Staff+ Software Engineer, Security | Cybersecurity | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5226046007) |
-| Verkada | Customer Success Manager – Federal Executive Protection and Residential Security | Cybersecurity | Maybe | Washington | Washington, D.C. United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5317243007) |
+| Verkada | Customer Success Manager – Federal Executive Protection and Residential Security | Cybersecurity | Maybe | Washington | Washington, D.C. United States | 2026-12-31 14:58 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5317243007) |
 | Wiz | Global Director, Security Outcome Architects (SOA) | Cybersecurity | Maybe | New York | New York City | 2026-12-11 08:11 | [Apply](https://www.wiz.io/careers/job/4735492006/:title?gh_jid=4735492006) |
 | Wiz | Technical Escalation & Incident Response Engineer | Cybersecurity | Maybe | New York | New York City | 2026-12-13 06:03 | [Apply](https://www.wiz.io/careers/job/4717894006/:title?gh_jid=4717894006) |
 | Wiz | Threat Detection Researcher (Windows/Linux/MacOS) | Cybersecurity | Maybe | New York | New York City | 2026-11-20 08:45 | [Apply](https://www.wiz.io/careers/job/4693950006/:title?gh_jid=4693950006) |
@@ -275,8 +273,8 @@ _Last updated 2026-12-31 02:00 ET — 310 roles from 88 company boards · 0 new 
 | Zscaler | Sr. Staff Threat Hunter | Cybersecurity | Maybe | Remote (US) | Remote - California, USA; Remote - USA | 2026-12-17 19:34 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5310617007) |
 | Zscaler | Federal SOC Leader | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5202105007) |
 | Zscaler | Sr. Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5200385007) |
-| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5252248007) |
+| Zscaler | Sr. Staff Site Reliability Engineer-Federal, Security Clearance | Cybersecurity | Maybe | Virginia | Crystal City, Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5128580007) |
 | Chime | IT Support Technician | IT / On-Ramp | Yes | New York | New York, NY, USA | 2026-12-17 19:24 | [Apply](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
 | Expel | IT Support Specialist | IT / On-Ramp | Yes | Virginia | Herndon, VA | 2026-10-07 17:12 | [Apply](https://expel.com/about/career-listing/8875646002?gh_jid=8875646002) |
 | GuidePoint Security | IT Support Specialist- Chicago, IL | IT / On-Ramp | Yes | Remote (US) | Remote | 2026-12-23 11:46 | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6306059004?gh_jid=6306059004) |
@@ -301,12 +299,11 @@ _Last updated 2026-12-31 02:00 ET — 310 roles from 88 company boards · 0 new 
 | Palantir | Support Specialist | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2022-09-06 22:07 | [Apply](https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a) |
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-03 19:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961305002) |
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-10 19:55 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961303002) |
-| Robinhood | Support Engineer | IT / On-Ramp | Maybe | California | Menlo Park, CA | 2026-12-29 13:17 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254) |
+| Robinhood | Support Engineer | IT / On-Ramp | Maybe | California | Menlo Park, CA | 2026-12-31 03:04 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254) |
 | Robinhood | Support Engineer | IT / On-Ramp | Maybe | Colorado | Denver, CO | 2026-12-19 03:46 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950) |
 | Stripe | Credit Operations Analyst | IT / On-Ramp | Maybe | Georgia, Illinois | Chicago, IL; Atlanta, GA; Toronto, Canada | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8354560) |
 | Stripe | Product Support Specialist | IT / On-Ramp | Maybe | New York | Chicago, New York | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8148497) |
 | Trace3 | System Administrator II | IT / On-Ramp | Maybe | Colorado | Colorado Springs, CO | 2026-12-22 12:09 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8155504?gh_jid=8155504) |
-| Trace3 | Help Desk Technician II | IT / On-Ramp | Maybe | Maryland | Linthicum Heights, MD | 2026-12-29 14:07 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8509266?gh_jid=8509266) |
 | Twilio | Technical Support Engineer 3 | IT / On-Ramp | Maybe | Remote (US) | Remote - US | 2026-12-18 16:21 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8484656) |
 | Verkada | Senior Technical Support Engineer | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/4997665007) |
 | Verkada | Technical Support Engineer | IT / On-Ramp | Maybe | California | San Mateo, CA United States | 2026-12-09 22:06 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5063200007) |
