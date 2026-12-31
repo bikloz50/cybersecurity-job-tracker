@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-30 22:41 ET — 313 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-31 02:00 ET — 310 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -252,10 +252,8 @@ _Last updated 2026-12-30 22:41 ET — 313 roles from 88 company boards · 0 new 
 | Wiz | Technical Escalation & Incident Response Engineer | Cybersecurity | Maybe | New York | New York City | 2026-12-13 06:03 | [Apply](https://www.wiz.io/careers/job/4717894006/:title?gh_jid=4717894006) |
 | Wiz | Threat Detection Researcher (Windows/Linux/MacOS) | Cybersecurity | Maybe | New York | New York City | 2026-11-20 08:45 | [Apply](https://www.wiz.io/careers/job/4693950006/:title?gh_jid=4693950006) |
 | Wiz | Security Engineer, Product & Production Infrastructure | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-04 12:40 | [Apply](https://www.wiz.io/careers/job/4711762006/:title?gh_jid=4711762006) |
-| Zscaler | Principal Security & Privacy Compliance Architect | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5292785007) |
 | Zscaler | Senior Product Marketing Manager - AI Security | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5313896007) |
 | Zscaler | Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-12-29 16:32 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5239544007) |
-| Zscaler | Staff Security Engineer (Identity & Access Systems) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5263590007) |
 | Zscaler | Staff Software Development Engineer-Development, Security, and Operations (DevSecOps) | Cybersecurity | Maybe | California | Santa Clara, California, USA | 2026-12-17 11:16 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5326927007) |
 | Zscaler | Senior Staff Security Researcher | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5267237007) |
 | Zscaler | Staff DevOps Engineer - Platform Engineering (AI Security) | Cybersecurity | Maybe | California, Remote (US) | Remote - USA; Santa Clara, California, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5298629007) |
@@ -270,7 +268,6 @@ _Last updated 2026-12-30 22:41 ET — 313 roles from 88 company boards · 0 new 
 | Zscaler | Principal Specialist Sales Engineer, Data Security - Majors, East | Cybersecurity | Maybe | Remote (US) | Remote - D.C., USA; Remote - Maryland, USA; Remote - Massachusetts, USA; Remote - New Jersey, USA; Remote - New York, USA; Remote - Virginia, USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5196229007) |
 | Zscaler | Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-15 19:05 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5327792007) |
 | Zscaler | Security-Compliance Program Manager | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5239089007) |
-| Zscaler | Security Compliance Specialist | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5239707007) |
 | Zscaler | Senior Professional Services Consultant - AI Security | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5129997007) |
 | Zscaler | Senior Professional Services Consultant - Zero Trust Branch Specialist | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5297257007) |
 | Zscaler | Senior Security Automation Engineer, AI & Business Processes | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-14 16:21 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5319126007) |
@@ -302,8 +299,8 @@ _Last updated 2026-12-30 22:41 ET — 313 roles from 88 company boards · 0 new 
 | Palantir | Support Engineer | IT / On-Ramp | Maybe | New York | New York, NY | 2026-05-19 18:25 | [Apply](https://jobs.lever.co/palantir/838bce97-415d-4cdc-95ea-904005feb131) |
 | Palantir | Support Engineer | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2026-12-08 16:45 | [Apply](https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634) |
 | Palantir | Support Specialist | IT / On-Ramp | Maybe | Washington | Washington, D.C. | 2022-09-06 22:07 | [Apply](https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a) |
-| Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-10 19:55 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961303002) |
 | Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-03 19:16 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961305002) |
+| Ping Identity | Senior Technical Support Engineer | IT / On-Ramp | Maybe | Remote (US) | USA - Remote  | 2026-12-10 19:55 | [Apply](https://job-boards.greenhouse.io/pingidentity/jobs/8961303002) |
 | Robinhood | Support Engineer | IT / On-Ramp | Maybe | California | Menlo Park, CA | 2026-12-29 13:17 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254) |
 | Robinhood | Support Engineer | IT / On-Ramp | Maybe | Colorado | Denver, CO | 2026-12-19 03:46 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950) |
 | Stripe | Credit Operations Analyst | IT / On-Ramp | Maybe | Georgia, Illinois | Chicago, IL; Atlanta, GA; Toronto, Canada | 2026-12-15 17:31 | [Apply](https://stripe.com/jobs/search?gh_jid=8354560) |
