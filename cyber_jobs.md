@@ -1,6 +1,6 @@
 # Cybersecurity & IT Job Tracker
 
-_Last updated 2026-12-31 20:28 ET — 307 roles from 88 company boards · 0 new since last run_
+_Last updated 2026-12-31 22:29 ET — 307 roles from 88 company boards · 0 new since last run_
 
 | Company | Role | Category | Entry? | States | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -49,11 +49,11 @@ _Last updated 2026-12-31 20:28 ET — 307 roles from 88 company boards · 0 new 
 | Coinbase | Threat Intelligence Platform Engineer | Cybersecurity | Maybe | Remote (US) | Remote - USA | 2026-12-17 03:02 | [Apply](https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619) |
 | Coinbase | Product Security Engineer, Offensive Security | Cybersecurity | Maybe | Texas | Dallas, TX | 2026-12-30 14:16 | [Apply](https://www.coinbase.com/careers/positions/8394654?gh_jid=8394654) |
 | Cyware | Cybersecurity Sales Engineer (REMOTE) | Cybersecurity | Maybe | Washington, Washington DC | Washington DC, United States | 2026-12-21 10:02 | [Apply](https://boards.greenhouse.io/cyware/jobs/5993966003?gh_jid=5993966003) |
-| Databricks | Principal Security Field Engineer | Cybersecurity | Maybe | California | Remote - California | 2026-12-22 19:18 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002) |
+| Databricks | Principal Security Field Engineer | Cybersecurity | Maybe | California | Remote - California | 2026-12-31 17:24 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002) |
 | Databricks | Senior Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7274908002) |
-| Databricks | Sr. Product Manager, Data Governance | Cybersecurity | Maybe | California | San Francisco, California | 2026-12-22 19:00 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002) |
-| Databricks | Sr. Staff Security Software Engineer - Agentic Security Engineering | Cybersecurity | Maybe | California | Remote - California | 2026-12-24 12:52 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002) |
-| Databricks | Sr. Staff Software Engineer — Observability, Insights & Governance | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-22 18:59 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002) |
+| Databricks | Sr. Product Manager, Data Governance | Cybersecurity | Maybe | California | San Francisco, California | 2026-12-31 16:53 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002) |
+| Databricks | Sr. Staff Security Software Engineer - Agentic Security Engineering | Cybersecurity | Maybe | California | Remote - California | 2026-12-31 17:24 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002) |
+| Databricks | Sr. Staff Software Engineer — Observability, Insights & Governance | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-31 16:50 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002) |
 | Databricks | Sr Staff Technical Program Manager- Security | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8818577002) |
 | Databricks | Staff Product Manager, Security | Cybersecurity | Maybe | California | San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002) |
 | Databricks | Staff Security Detection Engineer | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8184634002) |
@@ -61,13 +61,13 @@ _Last updated 2026-12-31 20:28 ET — 307 roles from 88 company boards · 0 new 
 | Databricks | Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7994770002) |
 | Databricks | Staff Software Engineer - Threat and Abuse Defense | Cybersecurity | Maybe | California | Mountain View, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002) |
 | Databricks | Staff Technical Program Manager- Security | Cybersecurity | Maybe | California | Mountain View, California; San Francisco, California | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8864290002) |
-| Databricks | Staff Technical Program Manager - Cleared/Security | Cybersecurity | Maybe | Virginia, Washington | McLean, Virginia; Washington, D.C. | 2026-12-22 19:14 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8493148002) |
+| Databricks | Staff Technical Program Manager - Cleared/Security | Cybersecurity | Maybe | Virginia, Washington | McLean, Virginia; Washington, D.C. | 2026-12-31 17:16 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8493148002) |
 | Databricks | Senior Staff Security Assurance Engineer - Public Sector | Cybersecurity | Maybe | Virginia, Washington, Washington DC | Remote - Virginia; Remote - Washington D.C.; United States | 2026-12-22 19:27 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002) |
 | Databricks | Deputy Facility Security Officer | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-12-22 19:26 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8811713002) |
 | Databricks | Senior Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | Washington | Bellevue, Washington | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7274902002) |
-| Databricks | Sr. Forward Deployed Engineer (FDE) - Public Sector/National Security | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-12-22 19:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8657478002) |
-| Databricks | Sr. Product Manager, Data Governance | Cybersecurity | Maybe | Washington | Seattle, Washington | 2026-12-22 19:00 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002) |
-| Databricks | Sr. Staff Software Engineer — Observability, Insights & Governance | Cybersecurity | Maybe | Washington | Bellevue, Washington; Seattle, Washington | 2026-12-22 18:59 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002) |
+| Databricks | Sr. Forward Deployed Engineer (FDE) - Public Sector/National Security | Cybersecurity | Maybe | Washington | Washington, D.C. | 2026-12-31 17:28 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8657478002) |
+| Databricks | Sr. Product Manager, Data Governance | Cybersecurity | Maybe | Washington | Seattle, Washington | 2026-12-31 16:53 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002) |
+| Databricks | Sr. Staff Software Engineer — Observability, Insights & Governance | Cybersecurity | Maybe | Washington | Bellevue, Washington; Seattle, Washington | 2026-12-31 16:50 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002) |
 | Databricks | Sr Staff Technical Program Manager- Security | Cybersecurity | Maybe | Washington | Bellevue, Washington; Seattle, Washington | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8818416002) |
 | Databricks | Staff Product Manager, Security | Cybersecurity | Maybe | Washington | Seattle, Washington | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002) |
 | Databricks | Staff Software Engineer - Security Infrastructure | Cybersecurity | Maybe | Washington | Bellevue, Washington | 2026-12-04 04:21 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7994759002) |
